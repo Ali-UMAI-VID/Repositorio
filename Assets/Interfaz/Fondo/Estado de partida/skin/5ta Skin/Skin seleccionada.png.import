@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dwe1wcg46h0g2"
-path="res://.godot/imported/skin default 1.png-826cde452c484ad730913012260fc8ec.ctex"
+uid="uid://cedqv1reyvqep"
+path="res://.godot/imported/Skin seleccionada.png-8de441daa2a86ec97df043f96f398273.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Boca/skin default 1.png"
-dest_files=["res://.godot/imported/skin default 1.png-826cde452c484ad730913012260fc8ec.ctex"]
+source_file="res://Assets/Interfaz/Fondo/Estado de partida/skin/5ta Skin/Skin seleccionada.png"
+dest_files=["res://.godot/imported/Skin seleccionada.png-8de441daa2a86ec97df043f96f398273.ctex"]
 
 [params]
 

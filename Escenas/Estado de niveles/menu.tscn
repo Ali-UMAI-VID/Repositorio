@@ -123,3 +123,5 @@ offset_top = 526.0
 offset_right = 1178.0
 offset_bottom = 626.0
 texture = ExtResource("4_jq00g")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=268364350]

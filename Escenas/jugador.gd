@@ -7,6 +7,7 @@ class_name Jugador
 @export var area_boca : Area2D
 @export var timer_inv : Timer
 @onready var maquina_estado = $MaquinaEstado
+@onready var skin_boca_pt_baja = $SkinBocaPtBaja
 
 var vida : float = 3
 
@@ -14,7 +15,7 @@ func _ready():
 	Globales.jugador = self
 
 func _physics_process(delta):
-
+	skin_boca_pt_baja.frame = Globales.game_data["skin_actual"] - 1
 	if Globales.vidas >= 4:
 		Globales.vidas = 4
 

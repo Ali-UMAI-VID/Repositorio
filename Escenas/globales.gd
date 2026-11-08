@@ -60,7 +60,14 @@ var game_data : Dictionary = {
 	"numero_nombre": 0,
 	
 	"sesion_juego" : 0,
-
+	
+	"monedas" : 12000,
+	"skin_actual" : 1 ,
+	"skin_2": false,
+	"skin_3": false,
+	"skin_4": false,
+	"skin_5": false,
+	"skin_6": false,
 }
 
 var score_actual: int = 0

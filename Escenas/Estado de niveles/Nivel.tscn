@@ -8,10 +8,15 @@
 [ext_resource type="Script" uid="uid://44netdbpfh0i" path="res://Escenas/timer_txt.gd" id="4_s50yn"]
 [ext_resource type="PackedScene" uid="uid://dgj8an7are67i" path="res://Escenas/vidas.tscn" id="5_0b4ry"]
 [ext_resource type="Texture2D" uid="uid://bkvpfj08n0hm6" path="res://Assets/Boca/Boca_pt_arriba.png" id="5_n15ev"]
+[ext_resource type="Texture2D" uid="uid://bpo1lk56qxejd" path="res://Assets/Boca/Boca_pt_arriba_2.png" id="7_db6od"]
 [ext_resource type="PackedScene" uid="uid://daox7cx03xwwd" path="res://Escenas/Objetos/Negativos/Placa.tscn" id="7_sxaxo"]
+[ext_resource type="Texture2D" uid="uid://cri4tb0rsxpp7" path="res://Assets/Boca/Boca_pt_arriba_3.png" id="8_wkal5"]
+[ext_resource type="Texture2D" uid="uid://bwnm57hqbjsk1" path="res://Assets/Boca/Boca_pt_arriba_4.png" id="9_14vwf"]
 [ext_resource type="PackedScene" uid="uid://lhy0toald5kc" path="res://Escenas/Objetos/Positivos/Speed.tscn" id="9_whbte"]
+[ext_resource type="Texture2D" uid="uid://bfo30s6ep1nu2" path="res://Assets/Boca/Boca_pt_arriba_5.png" id="10_56211"]
 [ext_resource type="Script" uid="uid://vymeyk5uc2dl" path="res://Escenas/spawn_enemigo.gd" id="10_sxaxo"]
 [ext_resource type="PackedScene" uid="uid://cmg1qdfm2gn71" path="res://Escenas/Objetos/Positivos/vinilo.tscn" id="11_jaqgx"]
+[ext_resource type="Texture2D" uid="uid://biturq3xevd1j" path="res://Assets/Boca/Boca_pt_arriba_6.png" id="11_n15ev"]
 [ext_resource type="PackedScene" uid="uid://bsteskqnltmjo" path="res://Escenas/Objetos/Positivos/disco.tscn" id="12_fbggv"]
 [ext_resource type="AudioStream" uid="uid://bldlio3gub6yg" path="res://Sonidos/Musica/Gimme Shelter (Nivel 3 Final) .mp3" id="12_whbte"]
 [ext_resource type="PackedScene" uid="uid://bdf4254vxb1jr" path="res://Escenas/Objetos/Positivos/puchos.tscn" id="13_2ddwb"]
@@ -33,6 +38,32 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("3_cewml")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_b5vyj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_n15ev")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_db6od")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_wkal5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_56211")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_14vwf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_n15ev")
 }],
 "loop": 1,
 "name": &"default",
@@ -162,10 +193,9 @@ script = ExtResource("10_sxaxo")
 [node name="Jugador" parent="Juego" unique_id=421185857 groups=["jugador"] instance=ExtResource("2_ctkg4")]
 position = Vector2(1229, 900)
 
-[node name="BocaPtArriba2" type="Sprite2D" parent="Juego/Jugador" unique_id=2129333803]
-position = Vector2(0, -23.000002)
-scale = Vector2(0.05, 0.05)
-texture = ExtResource("5_n15ev")
+[node name="BocaPtArriba" type="AnimatedSprite2D" parent="Juego/Jugador" unique_id=1052875804]
+position = Vector2(0, 1)
+sprite_frames = SubResource("SpriteFrames_b5vyj")
 
 [node name="Flash_animation" type="AnimationPlayer" parent="Juego" unique_id=1987774855]
 root_node = NodePath("../Fondo de juego")

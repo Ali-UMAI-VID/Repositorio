@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bygr28mmbjbvg"
-path="res://.godot/imported/skin mexico.png-627d1ee0ed6791bac1f7c6b0bc22957a.ctex"
+uid="uid://d4h2aul5dmui7"
+path="res://.godot/imported/Skin sin pagar.png-687ee98b14613a71cc9bc8debdda395d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Boca/skin mexico.png"
-dest_files=["res://.godot/imported/skin mexico.png-627d1ee0ed6791bac1f7c6b0bc22957a.ctex"]
+source_file="res://Assets/Interfaz/Fondo/Estado de partida/skin/3era Skin/Skin sin pagar.png"
+dest_files=["res://.godot/imported/Skin sin pagar.png-687ee98b14613a71cc9bc8debdda395d.ctex"]
 
 [params]
 

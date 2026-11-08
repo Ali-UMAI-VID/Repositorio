@@ -1,44 +1,151 @@
 [gd_scene format=3 uid="uid://sfpywx01bdqc"]
 
 [ext_resource type="Script" uid="uid://gpy44q3h16yo" path="res://Escenas/Estado de niveles/skins.gd" id="1_l4al5"]
-[ext_resource type="Texture2D" uid="uid://b03g0p7ftihhv" path="res://Assets/Boca/Fondo de skins  sin nada.png" id="3_tod2a"]
-[ext_resource type="Texture2D" uid="uid://dr3328ejjlshq" path="res://Assets/Interfaz/Posicion del usuario.png" id="4_epg0g"]
+[ext_resource type="Texture2D" uid="uid://p2tuqfag3q6l" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/Seleccion de skin.png" id="3_vq6pa"]
+[ext_resource type="Texture2D" uid="uid://cg5d4r56vhsf7" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/2da Skin/skin bloqueada.png" id="4_ab6ot"]
+[ext_resource type="Texture2D" uid="uid://bbjj28ewyctqm" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/volver.png" id="4_s4kcn"]
+[ext_resource type="Texture2D" uid="uid://dfw5m3oavvuxy" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/1era Skin/Skin elegida.png" id="5_fbe4y"]
+[ext_resource type="Texture2D" uid="uid://c6r4u2fbkpryn" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/2da Skin/skin seleccionada.png" id="5_g26qm"]
 [ext_resource type="AudioStream" uid="uid://c11quyq68bhrs" path="res://Sonidos/Efectos/Interfaz/boton(PersonajeElegido).wav" id="5_tod2a"]
-[ext_resource type="Texture2D" uid="uid://b1p3r6fdkjymd" path="res://Assets/Boca/skin default.png" id="7_fbe4y"]
-[ext_resource type="Texture2D" uid="uid://bdm25wkdemjv" path="res://Assets/Boca/skin default seleccionada.png" id="8_0vv0a"]
-[ext_resource type="Texture2D" uid="uid://dcc1db1d8b6mf" path="res://Assets/Boca/volver no.png" id="9_pwn54"]
-[ext_resource type="Texture2D" uid="uid://dim2b0223lrd8" path="res://Assets/Boca/volver si.png" id="10_so7gm"]
-[ext_resource type="PackedScene" uid="uid://ctve544ange1c" path="res://Escenas/Interfaz/skin_bloqueada.tscn" id="12_vq6pa"]
+[ext_resource type="Texture2D" uid="uid://by6l87b5h0yts" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/1era Skin/Skin no elegida.png" id="6_0vv0a"]
+[ext_resource type="Texture2D" uid="uid://cw8442xg7vl8m" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/2da Skin/skin sin pagar.png" id="6_hjdot"]
+[ext_resource type="Texture2D" uid="uid://b1dacb1ay153c" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/2da Skin/skin sin seleccionar.png" id="7_yvk4u"]
+[ext_resource type="Texture2D" uid="uid://b8ne7bl6ohkt2" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/3era Skin/Skin bloqueada.png" id="8_uvk0v"]
+[ext_resource type="Texture2D" uid="uid://bqv1dvkeh23cx" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/3era Skin/Skin seleccionada.png" id="9_iyj7r"]
+[ext_resource type="Texture2D" uid="uid://crgipk1gqn2dm" path="res://Assets/Interfaz/Iconos/Seleccion/Selector rojo.png" id="10_hggt6"]
+[ext_resource type="Texture2D" uid="uid://d4h2aul5dmui7" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/3era Skin/Skin sin pagar.png" id="10_sbel8"]
+[ext_resource type="Texture2D" uid="uid://b6f3ry37daiwx" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/3era Skin/Skin sin seleccionar.png" id="11_6npat"]
+[ext_resource type="Texture2D" uid="uid://bcigyjs54yc0a" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/4ta Skin/Skin bloqueada.png" id="12_stgtp"]
+[ext_resource type="Texture2D" uid="uid://bwvmvt2gw6w47" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/4ta Skin/Skin seleccionada.png" id="13_hmtkp"]
+[ext_resource type="Texture2D" uid="uid://tqete2yvlgvl" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/4ta Skin/Skin sin pagar.png" id="14_1ko7d"]
+[ext_resource type="Texture2D" uid="uid://c7x6ts888f2wk" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/4ta Skin/Skin sin seleccionar.png" id="15_wvai1"]
+[ext_resource type="Texture2D" uid="uid://du34e0srpnysq" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/5ta Skin/Skin bloqueada.png" id="16_bty58"]
+[ext_resource type="Texture2D" uid="uid://cedqv1reyvqep" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/5ta Skin/Skin seleccionada.png" id="17_k2qj5"]
+[ext_resource type="Texture2D" uid="uid://k8whbvo6lljl" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/5ta Skin/Skin sin pagar.png" id="18_vo375"]
+[ext_resource type="Texture2D" uid="uid://cttmuw3ro4a4v" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/5ta Skin/Skin sin seleccionar.png" id="19_tg4yk"]
+[ext_resource type="Texture2D" uid="uid://wud3umvg0h81" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/6ta Skin/Skin bloqueada.png" id="20_wugi6"]
+[ext_resource type="Texture2D" uid="uid://duuryum81isn8" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/6ta Skin/Skin seleccionada.png" id="21_w5ejw"]
+[ext_resource type="Texture2D" uid="uid://b7whacf4yqgdy" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/6ta Skin/Skin sin pagar.png" id="22_ejhtu"]
+[ext_resource type="Texture2D" uid="uid://bt0b1mm42o7v1" path="res://Assets/Interfaz/Fondo/Estado de partida/skin/6ta Skin/Skin sin seleccionar.png" id="23_ricxj"]
+[ext_resource type="FontFile" uid="uid://l3vsgpyihkfb" path="res://Assets/Interfaz/Tipografía/Jersey_20/Jersey20-Regular.ttf" id="28_inc1o"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vq16u"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_vq6pa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_s4kcn")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vpy8e"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("7_fbe4y")
+"texture": ExtResource("5_fbe4y")
 }, {
 "duration": 1.0,
-"texture": ExtResource("8_0vv0a")
+"texture": ExtResource("6_0vv0a")
 }],
 "loop": 1,
-"name": &"Boca_default",
+"name": &"Boca_Skin 1",
 "speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("9_pwn54")
+"texture": ExtResource("4_ab6ot")
 }, {
 "duration": 1.0,
-"texture": ExtResource("10_so7gm")
+"texture": ExtResource("6_hjdot")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_yvk4u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_g26qm")
 }],
 "loop": 1,
-"name": &"Volver",
+"name": &"Boca_Skin2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_uvk0v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_sbel8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_6npat")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_iyj7r")
+}],
+"loop": 1,
+"name": &"Boca_Skin_3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_stgtp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_1ko7d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_wvai1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_hmtkp")
+}],
+"loop": 1,
+"name": &"Boca_Skin_4",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_bty58")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_vo375")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_tg4yk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_k2qj5")
+}],
+"loop": 1,
+"name": &"Boca_Skin_5",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_wugi6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ejhtu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_ricxj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_w5ejw")
+}],
+"loop": 1,
+"name": &"Boca_Skin_6",
 "speed": 5.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vq16u"]
 size = Vector2(65, 62)
 
-[node name="Skins" type="Control" unique_id=815065086 node_paths=PackedStringArray("PosJugador", "sonido_boton", "skin_default", "boton_volver")]
+[node name="Skins" type="Control" unique_id=815065086 node_paths=PackedStringArray("PosJugador", "sonido_boton", "skin_default")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -48,57 +155,84 @@ grow_vertical = 2
 script = ExtResource("1_l4al5")
 PosJugador = NodePath("PosicionJugador")
 sonido_boton = NodePath("AudioStreamPlayer2D")
-skin_default = NodePath("Skin_default")
-boton_volver = NodePath("BotonVolver")
 escena_menu_path = "res://Escenas/Estado de niveles/menu.tscn"
+skin_default = NodePath("Skin_default")
 
-[node name="TextureRect" type="TextureRect" parent="." unique_id=1593142762]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
-texture = ExtResource("3_tod2a")
+[node name="FondoSkines" type="AnimatedSprite2D" parent="." unique_id=1691786608]
+sprite_frames = SubResource("SpriteFrames_vq16u")
+offset = Vector2(960, 540)
+
+[node name="Skin_default" type="AnimatedSprite2D" parent="." unique_id=2051464958]
+position = Vector2(426, 367)
+sprite_frames = SubResource("SpriteFrames_vpy8e")
+animation = &"Boca_Skin 1"
+centered = false
+offset = Vector2(-103, -123)
+
+[node name="Skin_2" type="AnimatedSprite2D" parent="." unique_id=218790932]
+position = Vector2(961, 367)
+sprite_frames = SubResource("SpriteFrames_vpy8e")
+animation = &"Boca_Skin2"
+centered = false
+offset = Vector2(-103, -123)
+
+[node name="Skin_3" type="AnimatedSprite2D" parent="." unique_id=581240392]
+position = Vector2(1496, 367)
+sprite_frames = SubResource("SpriteFrames_vpy8e")
+animation = &"Boca_Skin_3"
+centered = false
+offset = Vector2(-103, -123)
+
+[node name="Skin_4" type="AnimatedSprite2D" parent="." unique_id=1424050235]
+position = Vector2(426, 736)
+sprite_frames = SubResource("SpriteFrames_vpy8e")
+animation = &"Boca_Skin_4"
+centered = false
+offset = Vector2(-103, -123)
+
+[node name="Skin_5" type="AnimatedSprite2D" parent="." unique_id=979870491]
+position = Vector2(961, 736)
+sprite_frames = SubResource("SpriteFrames_vpy8e")
+animation = &"Boca_Skin_5"
+centered = false
+offset = Vector2(-103, -123)
+
+[node name="Skin_6" type="AnimatedSprite2D" parent="." unique_id=52587620]
+position = Vector2(1496, 736)
+sprite_frames = SubResource("SpriteFrames_vpy8e")
+animation = &"Boca_Skin_6"
+centered = false
+offset = Vector2(-103, -123)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=682698849]
-position = Vector2(317, 360)
 stream = ExtResource("5_tod2a")
 volume_db = -20.0
 autoplay = true
 
-[node name="Skin_default" type="AnimatedSprite2D" parent="." unique_id=2051464958]
-position = Vector2(483, 259)
-sprite_frames = SubResource("SpriteFrames_vpy8e")
-animation = &"Boca_default"
-centered = false
-
-[node name="Skin_bloqueada" parent="." unique_id=1855016422 node_paths=PackedStringArray("jugador_interfaz") instance=ExtResource("12_vq6pa")]
-position = Vector2(855, 259)
-jugador_interfaz = NodePath("../PosicionJugador/Area_pos_jug")
-
-[node name="Skin_bloq6" parent="." unique_id=695010644 instance=ExtResource("12_vq6pa")]
-position = Vector2(1228, 259)
-
-[node name="Skin_bloq7" parent="." unique_id=1470549026 instance=ExtResource("12_vq6pa")]
-position = Vector2(483, 628)
-
-[node name="Skin_bloq8" parent="." unique_id=1517682840 instance=ExtResource("12_vq6pa")]
-position = Vector2(855, 628)
-
-[node name="Skin_bloq9" parent="." unique_id=1391380490 instance=ExtResource("12_vq6pa")]
-position = Vector2(1228, 628)
-
-[node name="BotonVolver" type="AnimatedSprite2D" parent="." unique_id=142178437]
-position = Vector2(751, 942)
-sprite_frames = SubResource("SpriteFrames_vpy8e")
-animation = &"Volver"
-centered = false
-
 [node name="PosicionJugador" type="Sprite2D" parent="." unique_id=1627276431]
-modulate = Color(1, 1, 1, 0)
-position = Vector2(972, 795)
-texture = ExtResource("4_epg0g")
+position = Vector2(426, 367)
+texture = ExtResource("10_hggt6")
 
 [node name="Area_pos_jug" type="Area2D" parent="PosicionJugador" unique_id=2140236525]
 
 [node name="Col_jugador" type="CollisionShape2D" parent="PosicionJugador/Area_pos_jug" unique_id=1440750736]
 position = Vector2(0, 3)
 shape = SubResource("RectangleShape2D_vq16u")
+
+[node name="SelectorRojo" type="Sprite2D" parent="." unique_id=995051967]
+visible = false
+position = Vector2(426, 367)
+texture = ExtResource("10_hggt6")
+
+[node name="CantidadMonedas" type="Label" parent="." unique_id=922661026]
+layout_mode = 0
+offset_left = 298.0
+offset_top = 962.0
+offset_right = 469.0
+offset_bottom = 1027.0
+theme_override_colors/font_color = Color(1, 0, 0.22745098, 1)
+theme_override_fonts/font = ExtResource("28_inc1o")
+theme_override_font_sizes/font_size = 64
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1

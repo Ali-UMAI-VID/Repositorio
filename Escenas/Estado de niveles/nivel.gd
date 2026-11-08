@@ -7,6 +7,9 @@ extends Node2D
 
 @onready var interfaz = $Fondo/Interfaz
 @onready var fondo_de_juego = $"Juego/Fondo de juego"
+@onready var boca_pt_arriba = $Juego/Jugador/BocaPtArriba
+@onready var jugador = $Juego/Jugador
+
 
 func _ready():
 	print("Nivel: " + str(Globales.nivel))
@@ -19,6 +22,8 @@ func _on_area_muerte_body_entered(body):
 		body.queue_free()
 
 func _process(delta):
+	boca_pt_arriba.frame = jugador.skin_boca_pt_baja.frame
+
 	if Globales.nivel == 1:
 		fondo_de_juego.frame = 0
 		interfaz.frame = 0

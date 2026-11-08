@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cflgtat4gh3ec"
-path="res://.godot/imported/skin argentina.png-1e30ffd533d1ee2fdbc797b109f5aa15.ctex"
+uid="uid://bcigyjs54yc0a"
+path="res://.godot/imported/Skin bloqueada.png-6a799ad653585f6fd22d643d361a9444.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Boca/skin argentina.png"
-dest_files=["res://.godot/imported/skin argentina.png-1e30ffd533d1ee2fdbc797b109f5aa15.ctex"]
+source_file="res://Assets/Interfaz/Fondo/Estado de partida/skin/4ta Skin/Skin bloqueada.png"
+dest_files=["res://.godot/imported/Skin bloqueada.png-6a799ad653585f6fd22d643d361a9444.ctex"]
 
 [params]
 

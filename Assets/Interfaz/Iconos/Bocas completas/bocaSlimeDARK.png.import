@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bdxw4rylekkmo"
-path="res://.godot/imported/skin netherland.png-0ebf287841e6b0ac3dcc1f468ec31a61.ctex"
+uid="uid://d1ljajmtvttwb"
+path="res://.godot/imported/bocaSlimeDARK.png-90b18332f9465bad2a738f79c405b2f4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Boca/skin netherland.png"
-dest_files=["res://.godot/imported/skin netherland.png-0ebf287841e6b0ac3dcc1f468ec31a61.ctex"]
+source_file="res://Assets/Interfaz/Iconos/Bocas completas/bocaSlimeDARK.png"
+dest_files=["res://.godot/imported/bocaSlimeDARK.png-90b18332f9465bad2a738f79c405b2f4.ctex"]
 
 [params]
 

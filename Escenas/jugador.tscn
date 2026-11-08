@@ -1,14 +1,43 @@
 [gd_scene format=3 uid="uid://bkey2tnhjgvi0"]
 
 [ext_resource type="Script" uid="uid://btmoktkh3ist1" path="res://Escenas/jugador.gd" id="1_pd7u1"]
-[ext_resource type="Texture2D" uid="uid://dwe1wcg46h0g2" path="res://Assets/Boca/skin default 1.png" id="2_pd7u1"]
-[ext_resource type="Texture2D" uid="uid://bkvpfj08n0hm6" path="res://Assets/Boca/Boca_pt_arriba.png" id="3_ut6g8"]
+[ext_resource type="Texture2D" uid="uid://3hrrgywwy0cq" path="res://Assets/Boca/Boca_pt_abajo_2.png" id="3_u4ymj"]
+[ext_resource type="Texture2D" uid="uid://7sxnfosdxsrl" path="res://Assets/Boca/Boca_pt_abajo_3.png" id="4_3doo3"]
 [ext_resource type="Texture2D" uid="uid://1hqv2wmm7y4i" path="res://Assets/Boca/Boca_pt_abajo.png" id="4_wlual"]
+[ext_resource type="Texture2D" uid="uid://2yc4tnclnlmh" path="res://Assets/Boca/Boca_pt_abajo_4.png" id="5_fnc7j"]
 [ext_resource type="Script" uid="uid://17tscqufythh" path="res://Escenas/Jugador/Estados/maquina_estado.gd" id="5_wlual"]
+[ext_resource type="Texture2D" uid="uid://dfkmubjg7ms83" path="res://Assets/Boca/Boca_pt_abajo_5.png" id="6_lkbdx"]
 [ext_resource type="Script" uid="uid://bap7wfx4vu5yr" path="res://Escenas/Jugador/Estados/estado_normal.gd" id="6_rldw1"]
+[ext_resource type="Texture2D" uid="uid://pnucc7sf8lmy" path="res://Assets/Boca/Boca_pt_abajo_6.png" id="7_tg0k3"]
 [ext_resource type="Script" uid="uid://dhkh6gbar272g" path="res://Escenas/Jugador/Estados/estado_lento.gd" id="7_wkbbf"]
 [ext_resource type="Script" uid="uid://byh6lloincjnx" path="res://Escenas/Jugador/Estados/estado_quieto.gd" id="8_u4ymj"]
 [ext_resource type="Script" uid="uid://d3k5thakjr73s" path="res://Escenas/Jugador/Estados/estado_rapido.gd" id="9_3doo3"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vq16u"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_wlual")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_u4ymj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3doo3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_lkbdx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_fnc7j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_tg0k3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_n15ev"]
 size = Vector2(5600.001, 1210.0002)
@@ -18,24 +47,11 @@ script = ExtResource("1_pd7u1")
 area_boca = NodePath("AreaBoca")
 timer_inv = NodePath("TimerInvencible")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1974758011]
-visible = false
-position = Vector2(0, -1.9073486e-06)
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("2_pd7u1")
-
-[node name="BocaPtArriba" type="Sprite2D" parent="." unique_id=90007363]
-visible = false
-position = Vector2(0, -23.000002)
-scale = Vector2(0.05, 0.05)
-texture = ExtResource("3_ut6g8")
-
-[node name="BocaPtAbajo" type="Sprite2D" parent="." unique_id=1804463224]
-position = Vector2(0, 29)
-scale = Vector2(0.05, 0.05)
-texture = ExtResource("4_wlual")
+[node name="SkinBocaPtBaja" type="AnimatedSprite2D" parent="." unique_id=524083873]
+sprite_frames = SubResource("SpriteFrames_vq16u")
 
 [node name="AreaBoca" type="Area2D" parent="." unique_id=704754315 groups=["jugador"]]
+visible = false
 scale = Vector2(0.1, 0.1)
 
 [node name="CollisionBoca" type="CollisionShape2D" parent="AreaBoca" unique_id=1929314340]
