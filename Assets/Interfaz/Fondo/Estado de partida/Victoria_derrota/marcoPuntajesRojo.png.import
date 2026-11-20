@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://brsm38e1g1g5d"
-path="res://.godot/imported/Fondo de nivel 2.png-9645eb881f7c1debc8696ecd8a0624b2.ctex"
+uid="uid://dvkim3s4dpydh"
+path="res://.godot/imported/marcoPuntajesRojo.png-8e3d5a9e8fc078683c2e9f787764cc77.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Interfaz/Fondo/Fondo de nivel 2.png"
-dest_files=["res://.godot/imported/Fondo de nivel 2.png-9645eb881f7c1debc8696ecd8a0624b2.ctex"]
+source_file="res://Assets/Interfaz/Fondo/Estado de partida/Victoria_derrota/marcoPuntajesRojo.png"
+dest_files=["res://.godot/imported/marcoPuntajesRojo.png-8e3d5a9e8fc078683c2e9f787764cc77.ctex"]
 
 [params]
 
