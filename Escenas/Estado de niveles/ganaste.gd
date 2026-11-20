@@ -6,11 +6,6 @@ extends Control
 @export var PosJugador : TextureRect
 @onready var animacion_victoria = $Animacion_victoria
 
-@export var BotonRenaudar : AnimatedSprite2D
-@export var BotonMenu : AnimatedSprite2D
-@export var BotonOpciones : AnimatedSprite2D
-@export var BotonSalir : AnimatedSprite2D
-
 @onready var score_txt_1 = $ScoreTxt1
 @onready var score_txt_2 = $ScoreTxt2
 @onready var score_txt_3 = $ScoreTxt3
@@ -18,10 +13,16 @@ extends Control
 @onready var score_txt_5 = $ScoreTxt5
 var ranking = [1,2,3,4,5]
 var posiciones_y = [496 , 548, 600, 652, 704]
-
+@onready var animation_final_niveles = $AnimationFinalNiveles
 
 func _ready():
-	print(Globales.score_actual)
+	if Globales.nivel != 3:
+		animation_final_niveles.play("default")
+	if Globales.nivel == 3:
+		animation_final_niveles.play("Animacion_niveles_terminados")
+		Globales.game_data["monedas"] += 2000 * Globales.game_data["sesion_juego"]
+		print(Globales.game_data["monedas"])
+	#print(Globales.score_actual)
 	if Globales.game_data["sesion_juego"] <= 5:
 		var clave = "score_" + str(Globales.game_data["sesion_juego"])
 		Globales.game_data[clave] = Globales.score_actual
@@ -40,14 +41,12 @@ func _ready():
 	actualizar_posicion_score()
 
 func _process(delta):
-	score_txt_1.text = Globales.game_data["nombre_1"] + "                                                 " + str(Globales.game_data["score_1"])
-	score_txt_2.text = Globales.game_data["nombre_2"] + "                                                 " + str(Globales.game_data["score_2"])
-	score_txt_3.text = Globales.game_data["nombre_3"] + "                                                 " + str(Globales.game_data["score_3"])
-	score_txt_4.text = Globales.game_data["nombre_4"] + "                                                 " + str(Globales.game_data["score_4"])
-	score_txt_5.text = Globales.game_data["nombre_5"] + "                                                 " + str(Globales.game_data["score_5"])
+	score_txt_1.text = Globales.game_data["nombre_1"] + "                                                  " + str(Globales.game_data["score_1"])
+	score_txt_2.text = Globales.game_data["nombre_2"] + "                                                  " + str(Globales.game_data["score_2"])
+	score_txt_3.text = Globales.game_data["nombre_3"] + "                                                  " + str(Globales.game_data["score_3"])
+	score_txt_4.text = Globales.game_data["nombre_4"] + "                                                  " + str(Globales.game_data["score_4"])
+	score_txt_5.text = Globales.game_data["nombre_5"] + "                                                  " + str(Globales.game_data["score_5"])
 	actualizar_posicion_score()
-	
-	
 	
 	if PosJugador.position.x == 993:
 		animacion_victoria.frame = 1
@@ -72,6 +71,7 @@ func _process(delta):
 			Globales.nivel = 0
 			sonido_boton.play()
 			Globales.score_actual = 0
+			
 			await get_tree().change_scene_to_file(escena_menu_path)
 	#if PosJugador.position.y == 747:
 	#	BotonRenaudar.frame = 0

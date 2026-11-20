@@ -21,6 +21,3 @@ func transcicionar(nombre_estado: String):
 	estado.salida()
 	estado = nuevo_estado
 	estado.entrada()
-
-func _on_timer_efectos_timeout():
-	transcicionar("EstadoNormal")

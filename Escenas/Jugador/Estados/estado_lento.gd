@@ -1,10 +1,39 @@
 extends Estado
 class_name EstadoLento
+@onready var timer_efectos = $"../TimerEfectos"
 
 func entrada():
+	timer_efectos.start(3.0)
 	print("Velo lentooooooooooooooooo")
 	Globales.velocidad = 100
-	print(Globales.velocidad)
-	maquina.iniciar_timer(3.0)
-	#maquina.movimiento_lateral_activado = false
-	#maquina.player.velocity = Vector2.ZERO
+
+func salida():
+	timer_efectos.stop()
+
+func _on_timer_efectos_timeout():
+	if maquina.estado == self:
+		maquina.transcicionar("EstadoNormal")
+
+func _physics_process(delta):
+	if Globales.vidas == 0:
+		if maquina.estado == self:
+			maquina.transcicionar("EstadoNormal")
+	if Globales.timer == 0:
+		if maquina.estado == self:
+			maquina.transcicionar("EstadoNormal")
+
+func _on_area_boca_area_entered(area):
+	if area.is_in_group("marihuana"):
+		maquina.transcicionar("EstadoRapido")
+		
+	elif area.is_in_group("esposas"):
+		maquina.transcicionar("EstadoLento")
+		
+	elif area.is_in_group("pimienta"):
+		maquina.transcicionar("EstadoQuieto")
+
+	if area is Item:
+		area._on_boca_tocada()
+
+		if not area.enemigo:
+			area.queue_free()

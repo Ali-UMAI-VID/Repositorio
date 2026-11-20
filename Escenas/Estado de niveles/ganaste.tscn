@@ -1,19 +1,10 @@
 [gd_scene format=3 uid="uid://cj3xqtte02ph8"]
 
 [ext_resource type="Script" uid="uid://ckfh2h50qtpdt" path="res://Escenas/Estado de niveles/ganaste.gd" id="1_4kkfn"]
-[ext_resource type="Texture2D" uid="uid://byh8dyincwnsu" path="res://Assets/Interfaz/Fondo/Fondo GANASTE sin score.png" id="1_xkhw2"]
-[ext_resource type="Texture2D" uid="uid://cudlknht4tnqo" path="res://Assets/Interfaz/Fondo/Estado de partida/Ganaste_menu.png" id="2_6b11n"]
-[ext_resource type="Texture2D" uid="uid://d1h6bbir48wgf" path="res://Assets/Interfaz/botones/RENAUDAR NO.png" id="2_e5ve4"]
-[ext_resource type="Texture2D" uid="uid://cbc4cq1twptve" path="res://Assets/Interfaz/Fondo/Estado de partida/Ganaste_siguiente_nivel.png" id="3_4kkfn"]
-[ext_resource type="Texture2D" uid="uid://cuypqgwkthe3j" path="res://Assets/Interfaz/botones/RENAUDAR SI.png" id="3_l45wv"]
-[ext_resource type="Texture2D" uid="uid://dk2hq5crcprly" path="res://Assets/Interfaz/botones/VOLVER NO.png" id="4_0f3dl"]
-[ext_resource type="Texture2D" uid="uid://dimruaby31jv" path="res://Assets/Interfaz/botones/VOLVER SI.png" id="5_g3si4"]
-[ext_resource type="Texture2D" uid="uid://d0qbqki6l2pv0" path="res://Assets/Interfaz/botones/OPCIONES no.png" id="6_wb7pl"]
-[ext_resource type="Texture2D" uid="uid://cav7vl56fcvlu" path="res://Assets/Interfaz/botones/OPCIONES si.png" id="7_d2qor"]
-[ext_resource type="Texture2D" uid="uid://blxqejujrhl21" path="res://Assets/Interfaz/botones/salir no.png" id="8_6b11n"]
-[ext_resource type="Texture2D" uid="uid://112pquhkp1o3" path="res://Assets/Interfaz/botones/salir si.png" id="9_4kkfn"]
+[ext_resource type="Texture2D" uid="uid://d1x1y7pusyxvc" path="res://Assets/Interfaz/Fondo/Estado de partida/Victoria_derrota/ganaste_menu.png" id="2_cj6q3"]
+[ext_resource type="Texture2D" uid="uid://d3nnqjw244s0b" path="res://Assets/Interfaz/Fondo/Estado de partida/Victoria_derrota/ganaste_siguiente_nivel.png" id="3_oglql"]
+[ext_resource type="Texture2D" uid="uid://c5udcfm4dc38x" path="res://Assets/Interfaz/Fondo/Estado de partida/Victoria_derrota/marcoPuntajes.png" id="4_cj6q3"]
 [ext_resource type="Texture2D" uid="uid://dr3328ejjlshq" path="res://Assets/Interfaz/Posicion del usuario.png" id="11_g3si4"]
-[ext_resource type="PackedScene" uid="uid://dgj8an7are67i" path="res://Escenas/vidas.tscn" id="12_wb7pl"]
 [ext_resource type="FontFile" uid="uid://l3vsgpyihkfb" path="res://Assets/Interfaz/Tipografía/Jersey_20/Jersey20-Regular.ttf" id="13_4kkfn"]
 [ext_resource type="AudioStream" uid="uid://coha48li47hog" path="res://Sonidos/Efectos/Interfaz/soniditoQicNiIdea.wav" id="16_gumfd"]
 [ext_resource type="AudioStream" uid="uid://dlnj76kn4q24m" path="res://Sonidos/Musica/Start me up (PantallaTitulo) .mp3" id="17_4kkfn"]
@@ -22,73 +13,180 @@
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_6b11n")
+"texture": ExtResource("2_cj6q3")
 }, {
 "duration": 1.0,
-"texture": ExtResource("3_4kkfn")
+"texture": ExtResource("3_oglql")
 }],
 "loop": 1,
 "name": &"pasaje_jugador",
 "speed": 5.0
 }]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_cj6q3"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("2_e5ve4")
-}, {
-"duration": 1.0,
-"texture": ExtResource("3_l45wv")
-}],
-"loop": 1,
-"name": &"RENAUDAR",
-"speed": 5.0
-}]
+[sub_resource type="Animation" id="Animation_xkhw2"]
+resource_name = "Animacion_niveles_terminados"
+length = 3.000033
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Recompensas:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.9971676),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("1er Nivel:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("1er Nivel/fondonegro:self_modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("1er Nivel/1erniveltxt:self_modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 3.000033),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1)]
+}
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_oglql"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("4_0f3dl")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_g3si4")
-}],
-"loop": 1,
-"name": &"VOLVER AL MENU",
-"speed": 5.0
-}]
+[sub_resource type="Animation" id="Animation_e5ve4"]
+length = 3.0000000000000004
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Recompensas:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0009999999),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("1er Nivel:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("1er Nivel/fondonegro:self_modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("1er Nivel/1erniveltxt:self_modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_gumfd"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("6_wb7pl")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_d2qor")
-}],
-"loop": 1,
-"name": &"OPCIONES",
-"speed": 5.0
-}]
+[sub_resource type="Animation" id="Animation_60ryp"]
+resource_name = "default"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("1er Nivel/fondonegro:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("1er Nivel/1erniveltxt:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("1er Nivel:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Recompensas:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_42sko"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("8_6b11n")
-}, {
-"duration": 1.0,
-"texture": ExtResource("9_4kkfn")
-}],
-"loop": 1,
-"name": &"SALIR",
-"speed": 5.0
-}]
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_l45wv"]
+_data = {
+&"Animacion_niveles_terminados": SubResource("Animation_xkhw2"),
+&"RESET": SubResource("Animation_e5ve4"),
+&"default": SubResource("Animation_60ryp")
+}
 
-[node name="Ganaste" type="Control" unique_id=815065086 node_paths=PackedStringArray("sonido_boton", "PosJugador", "BotonRenaudar", "BotonMenu", "BotonOpciones", "BotonSalir")]
+[sub_resource type="CanvasTexture" id="CanvasTexture_7llaj"]
+
+[node name="Ganaste" type="Control" unique_id=815065086 node_paths=PackedStringArray("sonido_boton", "PosJugador")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -100,53 +198,23 @@ sonido_boton = NodePath("EfectoBoton")
 escena_menu_path = "res://Escenas/Estado de niveles/menu.tscn"
 escena_nivel_path = "res://Escenas/Estado de niveles/Nivel.tscn"
 PosJugador = NodePath("PosicionJugador")
-BotonRenaudar = NodePath("RENAUDAR")
-BotonMenu = NodePath("VOLVERALMENU")
-BotonOpciones = NodePath("OPCIONES")
-BotonSalir = NodePath("SALIR")
 
 [node name="Animacion_victoria" type="AnimatedSprite2D" parent="." unique_id=247934537]
 sprite_frames = SubResource("SpriteFrames_vq16u")
 animation = &"pasaje_jugador"
 offset = Vector2(960, 540)
 
-[node name="TextureRect" type="TextureRect" parent="." unique_id=1593142762]
-visible = false
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
-texture = ExtResource("1_xkhw2")
-
-[node name="RENAUDAR" type="AnimatedSprite2D" parent="." unique_id=1144120738]
-visible = false
-position = Vector2(1202, 540)
-sprite_frames = SubResource("SpriteFrames_cj6q3")
-animation = &"RENAUDAR"
-
-[node name="VOLVERALMENU" type="AnimatedSprite2D" parent="." unique_id=143567950]
-visible = false
-position = Vector2(1202, 668.5)
-sprite_frames = SubResource("SpriteFrames_oglql")
-animation = &"VOLVER AL MENU"
-
-[node name="OPCIONES" type="AnimatedSprite2D" parent="." unique_id=1938486510]
-visible = false
-position = Vector2(1202, 794)
-sprite_frames = SubResource("SpriteFrames_gumfd")
-animation = &"OPCIONES"
-
-[node name="SALIR" type="AnimatedSprite2D" parent="." unique_id=1055822296]
-visible = false
-position = Vector2(1202, 924)
-sprite_frames = SubResource("SpriteFrames_42sko")
-animation = &"SALIR"
+[node name="Marco_puntaje" type="Sprite2D" parent="." unique_id=1332364247]
+position = Vector2(971, 586.00006)
+scale = Vector2(1.0313654, 1.0313653)
+texture = ExtResource("4_cj6q3")
 
 [node name="ScoreTxt5" type="Label" parent="." unique_id=148081362]
 modulate = Color(0.8980392, 0.5764706, 0.019607844, 1)
 layout_mode = 0
 offset_left = 756.0
 offset_top = 704.0
-offset_right = 1087.0
+offset_right = 1367.0
 offset_bottom = 817.0
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("13_4kkfn")
@@ -159,7 +227,7 @@ modulate = Color(0.8980392, 0.5764706, 0.019607844, 1)
 layout_mode = 0
 offset_left = 756.0
 offset_top = 652.0
-offset_right = 1087.0
+offset_right = 1367.0
 offset_bottom = 765.0
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("13_4kkfn")
@@ -172,7 +240,7 @@ modulate = Color(0.8980392, 0.5764706, 0.019607844, 1)
 layout_mode = 0
 offset_left = 756.0
 offset_top = 600.0
-offset_right = 1087.0
+offset_right = 1367.0
 offset_bottom = 713.0
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("13_4kkfn")
@@ -185,7 +253,7 @@ modulate = Color(0.8980392, 0.5764706, 0.019607844, 1)
 layout_mode = 0
 offset_left = 756.0
 offset_top = 548.0
-offset_right = 1087.0
+offset_right = 1367.0
 offset_bottom = 661.0
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("13_4kkfn")
@@ -214,10 +282,6 @@ offset_right = 1429.0
 offset_bottom = 1007.0
 texture = ExtResource("11_g3si4")
 
-[node name="vidas" parent="." unique_id=1405326338 instance=ExtResource("12_wb7pl")]
-visible = false
-position = Vector2(745, 755)
-
 [node name="EfectoBoton" type="AudioStreamPlayer2D" parent="." unique_id=433396375]
 stream = ExtResource("16_gumfd")
 
@@ -226,3 +290,125 @@ stream = ExtResource("17_4kkfn")
 volume_db = -20.0
 pitch_scale = 1.2
 autoplay = true
+
+[node name="Puntajes" type="Label" parent="." unique_id=677831796]
+modulate = Color(0.8980392, 0.5764706, 0.019607844, 1)
+layout_mode = 0
+offset_left = 830.0
+offset_top = 401.0
+offset_right = 1131.0
+offset_bottom = 482.0
+theme_override_fonts/font = ExtResource("13_4kkfn")
+theme_override_font_sizes/font_size = 70
+text = "PUNTAJES"
+
+[node name="top5" type="Label" parent="." unique_id=694986528]
+modulate = Color(0.8980392, 0.5764706, 0.019607844, 1)
+layout_mode = 0
+offset_left = 579.0
+offset_top = 704.0
+offset_right = 619.0
+offset_bottom = 745.0
+theme_override_fonts/font = ExtResource("13_4kkfn")
+theme_override_font_sizes/font_size = 40
+text = "05"
+
+[node name="top4" type="Label" parent="." unique_id=1885044219]
+modulate = Color(0.8980392, 0.5764706, 0.019607844, 1)
+layout_mode = 0
+offset_left = 579.0
+offset_top = 652.0
+offset_right = 619.0
+offset_bottom = 693.0
+theme_override_fonts/font = ExtResource("13_4kkfn")
+theme_override_font_sizes/font_size = 40
+text = "04"
+
+[node name="top3" type="Label" parent="." unique_id=1212806591]
+modulate = Color(0.8980392, 0.5764706, 0.019607844, 1)
+layout_mode = 0
+offset_left = 579.0
+offset_top = 600.0
+offset_right = 619.0
+offset_bottom = 641.0
+theme_override_fonts/font = ExtResource("13_4kkfn")
+theme_override_font_sizes/font_size = 40
+text = "03"
+
+[node name="top2" type="Label" parent="." unique_id=1413767305]
+modulate = Color(0.8980392, 0.5764706, 0.019607844, 1)
+layout_mode = 0
+offset_left = 579.0
+offset_top = 548.0
+offset_right = 619.0
+offset_bottom = 589.0
+theme_override_fonts/font = ExtResource("13_4kkfn")
+theme_override_font_sizes/font_size = 40
+text = "02"
+
+[node name="top1" type="Label" parent="." unique_id=1154832939]
+modulate = Color(0.8980392, 0.5764706, 0.019607844, 1)
+layout_mode = 0
+offset_left = 579.0
+offset_top = 496.0
+offset_right = 619.0
+offset_bottom = 537.0
+theme_override_fonts/font = ExtResource("13_4kkfn")
+theme_override_font_sizes/font_size = 40
+text = "01"
+
+[node name="AnimationFinalNiveles" type="AnimationPlayer" parent="." unique_id=1857935005]
+libraries/ = SubResource("AnimationLibrary_l45wv")
+
+[node name="1er Nivel" type="CanvasLayer" parent="." unique_id=105187687]
+
+[node name="fondonegro" type="TextureRect" parent="1er Nivel" unique_id=1106569465]
+modulate = Color(0, 0, 0, 1)
+offset_left = 1001.0
+offset_top = 934.0
+offset_right = 1363.0
+offset_bottom = 989.0
+texture = SubResource("CanvasTexture_7llaj")
+
+[node name="1erniveltxt" type="Label" parent="1er Nivel" unique_id=1546641323]
+modulate = Color(0.6627451, 0.047058824, 0.047058824, 1)
+offset_left = 971.0
+offset_top = 920.0
+offset_right = 1445.0
+offset_bottom = 991.0
+theme_override_fonts/font = ExtResource("13_4kkfn")
+theme_override_font_sizes/font_size = 40
+text = "1ER NIVEL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Recompensas" type="CanvasLayer" parent="." unique_id=823717464]
+
+[node name="fondoazul" type="TextureRect" parent="Recompensas" unique_id=183232025]
+modulate = Color(0.039215688, 0.047058824, 0.10980392, 1)
+offset_left = 547.0
+offset_top = 404.0
+offset_right = 1400.0
+offset_bottom = 772.0
+texture = SubResource("CanvasTexture_7llaj")
+
+[node name="12k" type="Label" parent="Recompensas" unique_id=94425680]
+modulate = Color(0, 0.47647083, 0.8697607, 1)
+offset_left = 1037.0
+offset_top = 520.0
+offset_right = 1137.0
+offset_bottom = 715.0
+theme_override_fonts/font = ExtResource("13_4kkfn")
+theme_override_font_sizes/font_size = 70
+text = "2k"
+
+[node name="texto de felicitaciones" type="Label" parent="Recompensas" unique_id=624571446]
+modulate = Color(0.8980392, 0.5764706, 0.019607844, 1)
+offset_left = 461.0
+offset_top = 520.0
+offset_right = 1467.0
+offset_bottom = 665.0
+theme_override_fonts/font = ExtResource("13_4kkfn")
+theme_override_font_sizes/font_size = 70
+text = "Felicidades, recibiste        de monedas.
+Compra cualquier skin en la tienda!!!!!"

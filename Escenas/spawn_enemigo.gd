@@ -27,14 +27,14 @@ const objetos_nivel = [escena_vinilo, ENCENDEDOR,escena_puchos,escena_disco,esce
 #9. esposas - velocidad
 #10.pimienta congela
 #11.placa - vida -50score
-var prob_objetos_normal_nv1 = [0, 15, 20, 20, 40, 60, 40, 35, 0, 40,0]	#antes de los treinta segundos aparece
-const prob_objetos_30_nv1 = [0, 15, 20, 20, 40, 60, 40, 35, 75, 40,90]	#despues de los treinta segundos aparece
+var prob_objetos_normal_nv1 = [0, 5, 5, 20, 40, 60, 40, 35, 0, 40,0]	#antes de los treinta segundos aparece
+const prob_objetos_30_nv1 = [0, 5, 5, 20, 40, 60, 40, 35, 75, 40,90]	#despues de los treinta segundos aparece
 
-var prob_objetos_normal_nv2 = [0, 15, 20, 20, 40, 70, 50, 50, 0, 80,80]
-const prob_objetos_30_nv2 = [5, 15, 20, 20, 40, 70, 50, 50, 50, 80,80]
+var prob_objetos_normal_nv2 = [0, 5, 5, 20, 40, 70, 50, 50, 0, 80,80]
+const prob_objetos_30_nv2 = [5, 5, 5, 20, 40, 70, 50, 50, 50, 80,80]
 
-var prob_objetos_normal_nv3 = [2, 15, 20, 15, 20, 75, 30, 50, 75, 90,90]
-const prob_objetos_30_nv3 = [2, 15, 20, 15, 40, 75, 65, 50, 75, 90,90]
+var prob_objetos_normal_nv3 = [2, 5, 5, 15, 20, 75, 30, 50, 75, 90,90]
+const prob_objetos_30_nv3 = [2, 5, 5, 15, 40, 75, 65, 50, 75, 90,90]
 #const escena_enemigo = preload("res://Escenas/Maria.tscn")
 func spawn_enemigos():
 	if Globales.nivel == 0:

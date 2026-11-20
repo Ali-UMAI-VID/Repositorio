@@ -9,36 +9,13 @@ var timer : float = 60
 var vidas : int = 3
 var pucho : bool = false
 var nivel : int = 0
+
 var nivel_escena : Node2D
 
+var colision_jug: bool = false
 var flashbang: bool = false
+var marihuana_fondo: bool = false
 var velocidad: int = 400
-var velo_jug : bool = false
-var menos_velo: bool = false
-var congelado : bool = false
-var velo_normal: bool = false
-
-func _physics_process(delta):
-	if velo_jug == true:
-		velocidad = 1000
-		menos_velo = false
-		congelado = false
-		velo_normal == false
-	if menos_velo == true:
-		velocidad = 100
-		velo_jug = false
-		congelado = false
-		velo_normal == true
-	if congelado == true:
-		velocidad = 0
-		velo_jug = false
-		menos_velo = false
-		velo_normal == true
-	if velo_normal == true:
-		velocidad = 400
-		velo_jug = false
-		menos_velo = false
-		congelado = false
 
 #var numero_nombre: int = 0
 var nombre_nuevo: String = "---"
@@ -61,7 +38,7 @@ var game_data : Dictionary = {
 	
 	"sesion_juego" : 0,
 	
-	"monedas" : 12000,
+	"monedas" : 0,
 	"skin_actual" : 1 ,
 	"skin_2": false,
 	"skin_3": false,

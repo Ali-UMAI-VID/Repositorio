@@ -14,6 +14,8 @@ extends Control
 @export var BotonOpciones : AnimatedSprite2D
 @export var BotonSalir : AnimatedSprite2D
 
+@onready var ventana_opciones = $VentanaOpciones
+
 func _process(delta):
 	if PosJugador.position.y == 526:
 		BotonJugar.frame = 1
@@ -36,6 +38,9 @@ func _process(delta):
 		BotonTienda.frame = 0
 		BotonOpciones.frame = 1
 		BotonSalir.frame = 0
+		if 	Input.is_action_pressed("Espacio"):
+			sonido_boton.play()
+			ventana_opciones.visible = true
 	if PosJugador.position.y == 941.5:
 		BotonJugar.frame = 0
 		BotonTienda.frame = 0
@@ -54,3 +59,7 @@ func _physics_process(delta):
 		print(PosJugador.position)
 	#PosJugador.position.x = clamp(PosJugador.position.x,317,555)
 	PosJugador.position.y = clamp(PosJugador.position.y,526,941.5)
+
+
+func _on_button_pressed():
+	ventana_opciones.visible = false

@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://6erf3sb4lr07" path="res://Escenas/Objetos/Positivos/agua.gd" id="1_eugl0"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_eugl0"]
-size = Vector2(37, 72)
+size = Vector2(37, 54)
 
 [node name="Agua" type="Area2D" unique_id=1418312346]
 script = ExtResource("1_eugl0")
@@ -15,5 +15,5 @@ scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_dqyyp")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=567106293]
-position = Vector2(0, -37)
+position = Vector2(0, -73)
 shape = SubResource("RectangleShape2D_eugl0")

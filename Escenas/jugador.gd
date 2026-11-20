@@ -8,7 +8,7 @@ class_name Jugador
 @export var timer_inv : Timer
 @onready var maquina_estado = $MaquinaEstado
 @onready var skin_boca_pt_baja = $SkinBocaPtBaja
-
+@export var bocaptarriba : AnimatedSprite2D
 var vida : float = 3
 
 func _ready():
@@ -30,11 +30,13 @@ func perder_vida():
 	if invencible: return
 	Globales.vidas -= 1
 	invencible = true
+	bocaptarriba.modulate = Color(1,1,1,0.5)
 	modulate = Color(1,1,1,0.5)
 	timer_inv.start()
 
 func _on_timer_invencible_timeout():
 	invencible = false
+	bocaptarriba.modulate = Color(1,1,1,1)
 	modulate = Color(1,1,1,1)
 
 func actualizar_colision():
@@ -54,12 +56,15 @@ func actualizar_colision():
 
 func _on_area_boca_area_entered(area):
 	if area.is_in_group("marihuana"):
+		Globales.colision_jug = true
 		maquina_estado.transcicionar("EstadoRapido")
-
+		
 	elif area.is_in_group("esposas"):
+		Globales.colision_jug = true
 		maquina_estado.transcicionar("EstadoLento")
-
+		
 	elif area.is_in_group("pimienta"):
+		Globales.colision_jug = true
 		maquina_estado.transcicionar("EstadoQuieto")
 
 	if area is Item:

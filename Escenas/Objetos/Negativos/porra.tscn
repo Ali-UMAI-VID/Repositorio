@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://1uif747hh4x4" path="res://Assets/Objetos/Porra.png" id="2_uk001"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vq16u"]
-size = Vector2(147.0782, 25.455845)
+size = Vector2(114.5513, 25.455845)
 
 [node name="Porra" type="Area2D" unique_id=318324965]
 script = ExtResource("1_saqd8")
@@ -14,6 +14,7 @@ position = Vector2(0, -32)
 texture = ExtResource("2_uk001")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1553999859]
-position = Vector2(0.5000062, -32.5)
+position = Vector2(12.000002, -43.999996)
 rotation = -0.7853982
+scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("RectangleShape2D_vq16u")

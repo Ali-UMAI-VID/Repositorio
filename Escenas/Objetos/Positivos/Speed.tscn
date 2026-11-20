@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dbfjxjdtebs52" path="res://Assets/Objetos/marihuana pixel art.png" id="2_yqudo"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_yqudo"]
-radius = 52.0
+radius = 39.0
 
 [node name="Escena Speed" type="Area2D" unique_id=1239515536 node_paths=PackedStringArray("timer_velo") groups=["marihuana"]]
 script = ExtResource("1_sb2tv")
@@ -22,7 +22,7 @@ texture = ExtResource("2_yqudo")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1883949802]
 modulate = Color(1, 0.35980132, 0.9098305, 1)
-position = Vector2(-3, -52)
+position = Vector2(0, -77)
 shape = SubResource("CircleShape2D_yqudo")
 
 [connection signal="timeout" from="TimerSpeed" to="." method="_on_timer_speed_timeout"]
