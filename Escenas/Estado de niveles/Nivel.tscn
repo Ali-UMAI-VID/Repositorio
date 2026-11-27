@@ -31,6 +31,8 @@
 [ext_resource type="PackedScene" uid="uid://bu7rs1ug43q42" path="res://Escenas/Objetos/Negativos/pimienta_congela.tscn" id="23_n15ev"]
 [ext_resource type="Texture2D" uid="uid://dxn0n3vaye00c" path="res://Assets/Interfaz/Fondo/Nivel/Marco nv 3.png" id="26_14vwf"]
 [ext_resource type="PackedScene" uid="uid://cd2l5b6s68q7u" path="res://Escenas/Objetos/Negativos/porra.tscn" id="29_56211"]
+[ext_resource type="AudioStream" uid="uid://c120k7oxkysx6" path="res://Sonidos/Musica/Jumpin (Nivel 2) .mp3" id="31_n15ev"]
+[ext_resource type="AudioStream" uid="uid://bwpcdr1foh71x" path="res://Sonidos/Musica/Paint it black (Nivel 1).mp3" id="32_otbvg"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vq16u"]
 animations = [{
@@ -151,7 +153,7 @@ tracks/1/path = NodePath("../Flash:color")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0),
+"times": PackedFloat32Array(0.06666667),
 "transitions": PackedFloat32Array(1),
 "update": 0,
 "values": [Color(1, 1, 1, 1)]
@@ -163,26 +165,14 @@ length = 3.0000000000000004
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("../Flash:color")
+tracks/0/path = NodePath("../FiltroInvertido:material:shader_parameter/alpha")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.2, 3.0333333),
-"transitions": PackedFloat32Array(1, 1, 1),
+"times": PackedFloat32Array(0, 0.1, 0.26666665, 0.48, 0.67, 0.83, 1.0633333, 1.23, 1.4633334, 1.75, 1.9833333, 2.2333333, 2.4666667, 2.65, 2.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [Color(0.14509805, 0.69803923, 0, 1), Color(0.14597446, 0.6970928, 0, 1), Color(0.14509805, 0.69803923, 0, 1)]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("../Flash:modulate")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.23333333, 3.0333333),
-"transitions": PackedFloat32Array(1, 1, 1),
-"update": 0,
-"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.29411766), Color(1, 1, 1, 0)]
+"values": [0.0, 0.999999977648, 0.0, 0.999999977648, 0.0, 0.999999977648, 0.0, 0.999999977648, 0.0, 0.999999977648, 0.0, 0.999999977648, 0.0, 0.999999977648, 0.0]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_otbvg"]
@@ -195,6 +185,21 @@ _data = {
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hxvt1"]
 size = Vector2(1427, 62.5)
+
+[sub_resource type="Shader" id="Shader_vpy8e"]
+code = "shader_type canvas_item;
+uniform sampler2D screen_texture : hint_screen_texture;
+
+uniform float alpha : hint_range(0.0, 1.0, 0.01);
+
+void fragment() {
+	vec4 color = texture(screen_texture,SCREEN_UV);
+	COLOR = vec4(1.0 - color.rgb,alpha);
+}"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vq16u"]
+shader = SubResource("Shader_vpy8e")
+shader_parameter/alpha = 0.0
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vpy8e"]
 animations = [{
@@ -288,6 +293,14 @@ position = Vector2(1267, 1172)
 position = Vector2(776.5, 1390)
 shape = SubResource("RectangleShape2D_hxvt1")
 
+[node name="FiltroInvertido" type="ColorRect" parent="Juego" unique_id=84450138]
+material = SubResource("ShaderMaterial_vq16u")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
 [node name="Fondo" type="CanvasLayer" parent="." unique_id=2020750910]
 
 [node name="Interfaz" type="AnimatedSprite2D" parent="Fondo" unique_id=1759920994]
@@ -307,7 +320,7 @@ pivot_offset = Vector2(106, 65)
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("20_vv0mf")
 theme_override_font_sizes/font_size = 128
-text = "120"
+text = "0"
 horizontal_alignment = 1
 script = ExtResource("20_n15ev")
 
@@ -331,10 +344,23 @@ script = ExtResource("4_s50yn")
 wait_time = 0.5
 autostart = true
 
+[node name="AudioNivel3" type="AudioStreamPlayer" parent="." unique_id=770613825]
+stream = ExtResource("31_n15ev")
+volume_db = -20.0
+pitch_scale = 1.1
+bus = &"Musica"
+parameters/looping = false
+
+[node name="AudioNivel2" type="AudioStreamPlayer" parent="." unique_id=1907844630]
+stream = ExtResource("32_otbvg")
+volume_db = -20.0
+bus = &"Musica"
+parameters/looping = false
+
 [node name="AudioNivel1" type="AudioStreamPlayer" parent="." unique_id=618983815]
 stream = ExtResource("12_whbte")
-volume_db = -43.462
-autoplay = true
+volume_db = -20.0
+bus = &"Musica"
 parameters/looping = false
 
 [connection signal="body_entered" from="Juego/AreaMuerte" to="." method="_on_area_muerte_body_entered"]

@@ -9,15 +9,30 @@ extends Node2D
 @onready var fondo_de_juego = $"Juego/Fondo de juego"
 @onready var boca_pt_arriba = $Juego/BocaPtArriba
 @onready var jugador = $Juego/Jugador
-
+@onready var audio_nivel_1 = $AudioNivel1
+@onready var audio_nivel_2 = $AudioNivel2
+@onready var audio_nivel_3 = $AudioNivel3
 
 func _ready():
+	if Globales.nivel == 1:
+		audio_nivel_1.play()
+	else: audio_nivel_1.stop()
+	
+	if Globales.nivel == 2:
+		audio_nivel_2.play()
+	else: audio_nivel_2.stop()
+	
+	if Globales.nivel == 3:
+		audio_nivel_3.play()
+	else: audio_nivel_3.stop()
 	jugador.add_child(boca_pt_arriba)
 	
 	print("Nivel: " + str(Globales.nivel))
 	print("sesion:"  + str(Globales.game_data["sesion_juego"]))
 	Globales.timer = 30
 	Globales.nivel_escena = self
+	await get_tree().process_frame
+	Globales.jugador.maquina_estado.transcicionar("EstadoNormal")
 
 func _on_area_muerte_body_entered(body):
 	if body is Enemigo:
@@ -43,16 +58,17 @@ func _process(delta):
 	if Globales.flashbang == true and Globales.vidas > 0:
 		flash_animation.play("flashes_nivel")
 		await flash_animation.animation_finished
+		flash_animation.stop()
 		Globales.flashbang = false
 	Globales.timer -= delta
 	if Globales.timer <= 0:
 		#print("xd")
-		Globales.marihuana_fondo == false
-		Globales.flashbang == false
+		Globales.marihuana_fondo = false
+		Globales.flashbang = false
 		get_tree().change_scene_to_file(escena_ganaste_path)
 	if Globales.vidas <= 0:
-		Globales.marihuana_fondo == false
-		Globales.flashbang == false
+		Globales.marihuana_fondo = false
+		Globales.flashbang = false
 		get_tree().change_scene_to_file(escena_perdiste_path)
 
 	if Globales.marihuana_fondo == true:

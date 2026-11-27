@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dc41dctestyeb" path="res://Assets/Objetos/vinilo pixel art.png" id="1_cac4e"]
 [ext_resource type="Script" uid="uid://dfvwrxpakxmkm" path="res://Escenas/Objetos/Positivos/vinilo.gd" id="1_qs8ef"]
+[ext_resource type="AudioStream" uid="uid://bicmyc1qct5lt" path="res://Sonidos/Efectos/Objetos/Positivos/VINILO(+2vida).wav" id="3_s2ylp"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_qs8ef"]
 radius = 33.06055
@@ -17,3 +18,7 @@ texture = ExtResource("1_cac4e")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1270677633]
 position = Vector2(0, -53)
 shape = SubResource("CircleShape2D_qs8ef")
+
+[node name="SonidoVinilo" type="AudioStreamPlayer2D" parent="." unique_id=74974244]
+stream = ExtResource("3_s2ylp")
+bus = &"Efectos"

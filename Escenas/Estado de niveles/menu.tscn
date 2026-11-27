@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c83qedt3ffld5"]
 
 [ext_resource type="Script" uid="uid://chy2krhifb54k" path="res://Escenas/Estado de niveles/menu.gd" id="1_2fnph"]
+[ext_resource type="PackedScene" uid="uid://boxfsy4mht7el" path="res://Escenas/Interfaz/opciones.tscn" id="2_imrmf"]
 [ext_resource type="Texture2D" uid="uid://ddv0jghhawdc8" path="res://Assets/Interfaz/Fondo/fondo menu.png" id="3_dn2hn"]
 [ext_resource type="Texture2D" uid="uid://dr3328ejjlshq" path="res://Assets/Interfaz/Posicion del usuario.png" id="4_jq00g"]
 [ext_resource type="AudioStream" uid="uid://dlnj76kn4q24m" path="res://Sonidos/Musica/Start me up (PantallaTitulo) .mp3" id="4_o6iyx"]
@@ -13,8 +14,6 @@
 [ext_resource type="Texture2D" uid="uid://112pquhkp1o3" path="res://Assets/Interfaz/botones/salir si.png" id="12_thyyr"]
 [ext_resource type="Texture2D" uid="uid://dpurng31e8abd" path="res://Assets/Interfaz/botones/BOTON TIENDA 2.png" id="13_u4hrg"]
 [ext_resource type="Texture2D" uid="uid://c7y1jk455o7o2" path="res://Assets/Interfaz/botones/BOTON TIENDA.png" id="14_ghd6a"]
-[ext_resource type="Texture2D" uid="uid://c5udcfm4dc38x" path="res://Assets/Interfaz/Fondo/Estado de partida/Victoria_derrota/marcoPuntajes.png" id="14_l30rk"]
-[ext_resource type="FontFile" uid="uid://l3vsgpyihkfb" path="res://Assets/Interfaz/Tipografía/Jersey_20/Jersey20-Regular.ttf" id="15_fxen5"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vq16u"]
 animations = [{
@@ -91,10 +90,15 @@ texture = ExtResource("3_dn2hn")
 stream = ExtResource("4_o6iyx")
 volume_db = -20.0
 autoplay = true
+bus = &"Musica"
 
 [node name="BotonEfecto" type="AudioStreamPlayer2D" parent="." unique_id=1858944687]
 stream = ExtResource("5_dn2hn")
-volume_db = -33.95
+bus = &"Efectos"
+
+[node name="SonidoTienda" type="AudioStreamPlayer2D" parent="." unique_id=1577529949]
+stream = ExtResource("5_dn2hn")
+bus = &"Efectos"
 
 [node name="JugarSprites" type="AnimatedSprite2D" parent="." unique_id=175013160]
 position = Vector2(960, 574)
@@ -131,9 +135,8 @@ texture = ExtResource("4_jq00g")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=268364350]
 
-[node name="VentanaOpciones" type="PanelContainer" parent="." unique_id=1992442526]
+[node name="Opciones" parent="." unique_id=1717853450 instance=ExtResource("2_imrmf")]
 visible = false
-self_modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -144,72 +147,3 @@ offset_left = -644.0
 offset_top = -271.0
 offset_right = 644.0
 offset_bottom = 271.0
-grow_horizontal = 2
-grow_vertical = 2
-pivot_offset = Vector2(644, 272)
-
-[node name="TextureRect" type="TextureRect" parent="VentanaOpciones" unique_id=880969524]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture = ExtResource("14_l30rk")
-
-[node name="VBoxContainer" type="VBoxContainer" parent="VentanaOpciones" unique_id=1741656680]
-layout_mode = 2
-size_flags_vertical = 4
-
-[node name="HBoxContainer" type="HBoxContainer" parent="VentanaOpciones/VBoxContainer" unique_id=658818264]
-layout_mode = 2
-size_flags_vertical = 6
-alignment = 1
-
-[node name="Label" type="Label" parent="VentanaOpciones/VBoxContainer/HBoxContainer" unique_id=1834029922]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("15_fxen5")
-theme_override_font_sizes/font_size = 64
-text = "Opciones                                                                    "
-
-[node name="Button" type="Button" parent="VentanaOpciones/VBoxContainer/HBoxContainer" unique_id=1056432387]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("15_fxen5")
-theme_override_font_sizes/font_size = 64
-text = "X"
-
-[node name="TabContainer" type="TabContainer" parent="VentanaOpciones/VBoxContainer" unique_id=1840788519]
-layout_mode = 2
-current_tab = 0
-
-[node name="Brillo" type="VBoxContainer" parent="VentanaOpciones/VBoxContainer/TabContainer" unique_id=627337183]
-layout_mode = 2
-metadata/_tab_index = 0
-
-[node name="Label" type="Label" parent="VentanaOpciones/VBoxContainer/TabContainer/Brillo" unique_id=1321479643]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("15_fxen5")
-text = "Brillo"
-
-[node name="Button" type="Button" parent="VentanaOpciones/VBoxContainer/TabContainer/Brillo" unique_id=1033627622]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("15_fxen5")
-text = "Brillo"
-
-[node name="Sonido" type="VBoxContainer" parent="VentanaOpciones/VBoxContainer/TabContainer" unique_id=870311294]
-visible = false
-layout_mode = 2
-metadata/_tab_index = 1
-
-[node name="Label" type="Label" parent="VentanaOpciones/VBoxContainer/TabContainer/Sonido" unique_id=1653213106]
-layout_mode = 2
-text = "Sonido"
-
-[node name="Button" type="Button" parent="VentanaOpciones/VBoxContainer/TabContainer/Sonido" unique_id=2018214757]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("15_fxen5")
-text = "Volumen general"
-
-[node name="Button2" type="Button" parent="VentanaOpciones/VBoxContainer/TabContainer/Sonido" unique_id=1203648780]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("15_fxen5")
-text = "Efectos de sonido"
-
-[connection signal="pressed" from="VentanaOpciones/VBoxContainer/HBoxContainer/Button" to="." method="_on_button_pressed"]

@@ -6,7 +6,7 @@ class_name Jugador
 #@export var animacion_lengua : AnimationPlayer
 @export var area_boca : Area2D
 @export var timer_inv : Timer
-@onready var maquina_estado = $MaquinaEstado
+@onready var maquina_estado : MaquinaEstado = $MaquinaEstado
 @onready var skin_boca_pt_baja = $SkinBocaPtBaja
 @export var bocaptarriba : AnimatedSprite2D
 var vida : float = 3
@@ -40,9 +40,9 @@ func _on_timer_invencible_timeout():
 	modulate = Color(1,1,1,1)
 
 func actualizar_colision():
-	if Globales.velocidad == 1000:
+	if Globales.velocidad == 1500:
 		collision_mask = 1
-	elif Globales.velocidad == 200:
+	elif Globales.velocidad == 300:
 		collision_mask = 3
 	else:
 		collision_mask = 3

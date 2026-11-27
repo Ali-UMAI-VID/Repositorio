@@ -6,18 +6,11 @@ class_name EstadoRapido
 func entrada():
 	timer_efectos.start(3.0)
 	print("Velo rapidaaaaaaaaa")
-	Globales.velocidad = 1000
+	Globales.velocidad = 1500
 
 func salida():
 	timer_efectos.stop()
 
-func _physics_process(delta):
-	if Globales.vidas == 0:
-		if maquina.estado == self:
-			maquina.transcicionar("EstadoNormal")
-	if Globales.timer == 0:
-		if maquina.estado == self:
-			maquina.transcicionar("EstadoNormal")
 func _on_timer_efectos_timeout():
 	if maquina.estado == self:
 		maquina.transcicionar("EstadoNormal")

@@ -37,6 +37,7 @@ escena_nivel_path = "res://Escenas/Estado de niveles/Nivel.tscn"
 
 [node name="EfectoBoton" type="AudioStreamPlayer2D" parent="." unique_id=1582099448]
 stream = ExtResource("3_2geqd")
+bus = &"Efectos"
 
 [node name="AnimacionDerrota" type="AnimatedSprite2D" parent="." unique_id=441054676]
 sprite_frames = SubResource("SpriteFrames_p3jug")
@@ -117,6 +118,7 @@ stream = ExtResource("5_nle34")
 volume_db = -25.0
 pitch_scale = 0.67
 autoplay = true
+bus = &"Musica"
 
 [node name="PosicionJugador" type="TextureRect" parent="." unique_id=98362344]
 modulate = Color(1, 1, 1, 0)

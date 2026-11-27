@@ -16,6 +16,7 @@ extends Control
 @onready var skin_5 = $Skin_5
 @onready var skin_6 = $Skin_6
 @onready var cantidad_monedas = $CantidadMonedas
+@onready var sonido_skin_elegida = $SonidoSkinElegida
 
 
 func _physics_process(delta):
@@ -28,7 +29,8 @@ func _physics_process(delta):
 	else: skin_default.frame = 1
 
 	if PosJugador.position.x == skin_default.position.x:
-		if Input.is_action_pressed("Espacio"):
+		if Input.is_action_just_pressed("Espacio"):
+			sonido_skin_elegida.play()
 			Globales.game_data["skin_actual"] = 1
 
 
@@ -47,7 +49,8 @@ func _physics_process(delta):
 	if Globales.game_data["skin_2"] == true:
 		skin_2.frame = 2
 		if PosJugador.position.x == skin_2.position.x and PosJugador.position.y == skin_2.position.y:
-			if Input.is_action_pressed("Espacio"):
+			if Input.is_action_just_pressed("Espacio"):
+				sonido_skin_elegida.play()
 				Globales.game_data["skin_actual"] = 2
 
 	if Globales.game_data["skin_actual"] == 2:
@@ -71,7 +74,8 @@ func _physics_process(delta):
 	if Globales.game_data["skin_3"] == true:
 		skin_3.frame = 2
 		if PosJugador.position.x == skin_3.position.x and PosJugador.position.y == skin_3.position.y:
-			if Input.is_action_pressed("Espacio"):
+			if Input.is_action_just_pressed("Espacio"):
+				sonido_skin_elegida.play()
 				Globales.game_data["skin_actual"] = 3
 
 	if Globales.game_data["skin_actual"] == 3:
@@ -91,7 +95,8 @@ func _physics_process(delta):
 	if Globales.game_data["skin_4"] == true:
 		skin_4.frame = 2
 		if PosJugador.position.x == skin_4.position.x and PosJugador.position.y == skin_4.position.y:
-			if Input.is_action_pressed("Espacio"):
+			if Input.is_action_just_pressed("Espacio"):
+				sonido_skin_elegida.play()
 				Globales.game_data["skin_actual"] = 4
 
 	if Globales.game_data["skin_actual"] == 4:
@@ -111,7 +116,8 @@ func _physics_process(delta):
 	if Globales.game_data["skin_5"] == true:
 		skin_5.frame = 2
 		if PosJugador.position.x == skin_5.position.x and PosJugador.position.y == skin_5.position.y:
-			if Input.is_action_pressed("Espacio"):
+			if Input.is_action_just_pressed("Espacio"):
+				sonido_skin_elegida.play()
 				Globales.game_data["skin_actual"] = 5
 
 	if Globales.game_data["skin_actual"] == 5:
@@ -133,7 +139,8 @@ func _physics_process(delta):
 	if Globales.game_data["skin_6"] == true:
 		skin_6.frame = 2
 		if PosJugador.position.x == skin_6.position.x and PosJugador.position.y == skin_6.position.y:
-			if Input.is_action_pressed("Espacio"):
+			if Input.is_action_just_pressed("Espacio"):
+				sonido_skin_elegida.play()
 				Globales.game_data["skin_actual"] = 6
 
 	if Globales.game_data["skin_actual"] == 6:

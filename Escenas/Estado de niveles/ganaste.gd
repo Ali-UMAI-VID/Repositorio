@@ -14,14 +14,19 @@ extends Control
 var ranking = [1,2,3,4,5]
 var posiciones_y = [496 , 548, 600, 652, 704]
 @onready var animation_final_niveles = $AnimationFinalNiveles
+@onready var texto_de_felicitaciones = $"Recompensas/texto de felicitaciones"
 
 func _ready():
-	if Globales.nivel != 3:
-		animation_final_niveles.play("default")
 	if Globales.nivel == 3:
 		animation_final_niveles.play("Animacion_niveles_terminados")
 		Globales.game_data["monedas"] += 2000 * Globales.game_data["sesion_juego"]
-		print(Globales.game_data["monedas"])
+		print(Globales.game_data["monedas"])	
+	
+	texto_de_felicitaciones.text = "Felicidades, recibiste " + str(Globales.game_data["monedas"]) + " de monedas.
+REVISA LA TIENDA!!!!!!"
+	if Globales.nivel != 3:
+		animation_final_niveles.play("default")
+
 	#print(Globales.score_actual)
 	if Globales.game_data["sesion_juego"] <= 5:
 		var clave = "score_" + str(Globales.game_data["sesion_juego"])
@@ -71,7 +76,6 @@ func _process(delta):
 			Globales.nivel = 0
 			sonido_boton.play()
 			Globales.score_actual = 0
-			
 			await get_tree().change_scene_to_file(escena_menu_path)
 	#if PosJugador.position.y == 747:
 	#	BotonRenaudar.frame = 0

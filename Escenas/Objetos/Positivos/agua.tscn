@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://e1ow7oothnhe" path="res://Assets/Objetos/botella pixel art.png" id="1_dqyyp"]
 [ext_resource type="Script" uid="uid://6erf3sb4lr07" path="res://Escenas/Objetos/Positivos/agua.gd" id="1_eugl0"]
+[ext_resource type="AudioStream" uid="uid://ctd5uxx333rep" path="res://Sonidos/Efectos/Objetos/Positivos/Agua(15pts).wav" id="3_tppj6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_eugl0"]
 size = Vector2(37, 54)
@@ -17,3 +18,7 @@ texture = ExtResource("1_dqyyp")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=567106293]
 position = Vector2(0, -73)
 shape = SubResource("RectangleShape2D_eugl0")
+
+[node name="SonidoAgua" type="AudioStreamPlayer2D" parent="." unique_id=1152934815]
+stream = ExtResource("3_tppj6")
+bus = &"Efectos"

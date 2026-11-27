@@ -208,6 +208,7 @@ offset = Vector2(-103, -123)
 stream = ExtResource("5_tod2a")
 volume_db = -20.0
 autoplay = true
+bus = &"Efectos"
 
 [node name="PosicionJugador" type="Sprite2D" parent="." unique_id=1627276431]
 position = Vector2(426, 367)
@@ -236,3 +237,9 @@ theme_override_font_sizes/font_size = 64
 text = "0"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="SonidoSkinElegida" type="AudioStreamPlayer2D" parent="." unique_id=2126644402]
+stream = ExtResource("5_tod2a")
+volume_db = -11.725
+pitch_scale = 5.0
+bus = &"Efectos"

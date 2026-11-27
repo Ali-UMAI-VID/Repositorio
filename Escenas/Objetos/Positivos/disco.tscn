@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c0sny2dbg5bw" path="res://Escenas/Objetos/Positivos/disco.gd" id="1_76wg1"]
 [ext_resource type="Texture2D" uid="uid://cyvtbb6moua1c" path="res://Assets/Objetos/cd pixel art.png" id="2_76wg1"]
+[ext_resource type="AudioStream" uid="uid://mgx718qerk4j" path="res://Sonidos/Efectos/Objetos/Positivos/CD(+1vida).wav" id="3_chc1m"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_76wg1"]
 radius = 32.01562
@@ -17,3 +18,8 @@ texture = ExtResource("2_76wg1")
 [node name="ColisionDisco" type="CollisionShape2D" parent="." unique_id=432799499]
 position = Vector2(0, -43)
 shape = SubResource("CircleShape2D_76wg1")
+
+[node name="SonidoDisco" type="AudioStreamPlayer2D" parent="." unique_id=728334498]
+stream = ExtResource("3_chc1m")
+volume_db = -10.069
+bus = &"Efectos"

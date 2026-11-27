@@ -10,14 +10,6 @@ func entrada():
 func salida():
 	timer_efectos.stop()
 
-func _physics_process(delta):
-	if Globales.vidas == 0:
-		if maquina.estado == self:
-			maquina.transcicionar("EstadoNormal")
-	if Globales.timer == 0:
-		if maquina.estado == self:
-			maquina.transcicionar("EstadoNormal")
-
 func _on_timer_efectos_timeout():
 	if maquina.estado == self:
 		maquina.transcicionar("EstadoNormal")

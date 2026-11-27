@@ -5,7 +5,7 @@ class_name EstadoLento
 func entrada():
 	timer_efectos.start(3.0)
 	print("Velo lentooooooooooooooooo")
-	Globales.velocidad = 100
+	Globales.velocidad = 300
 
 func salida():
 	timer_efectos.stop()
@@ -14,21 +14,14 @@ func _on_timer_efectos_timeout():
 	if maquina.estado == self:
 		maquina.transcicionar("EstadoNormal")
 
-func _physics_process(delta):
-	if Globales.vidas == 0:
-		if maquina.estado == self:
-			maquina.transcicionar("EstadoNormal")
-	if Globales.timer == 0:
-		if maquina.estado == self:
-			maquina.transcicionar("EstadoNormal")
 
 func _on_area_boca_area_entered(area):
 	if area.is_in_group("marihuana"):
 		maquina.transcicionar("EstadoRapido")
-		
+
 	elif area.is_in_group("esposas"):
 		maquina.transcicionar("EstadoLento")
-		
+
 	elif area.is_in_group("pimienta"):
 		maquina.transcicionar("EstadoQuieto")
 

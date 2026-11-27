@@ -15,7 +15,7 @@ var nivel_escena : Node2D
 var colision_jug: bool = false
 var flashbang: bool = false
 var marihuana_fondo: bool = false
-var velocidad: int = 400
+var velocidad: int = 1000
 
 #var numero_nombre: int = 0
 var nombre_nuevo: String = "---"
@@ -44,11 +44,13 @@ var game_data : Dictionary = {
 	"skin_3": false,
 	"skin_4": false,
 	"skin_5": false,
-	"skin_6": false,
+	"skin_6": false
 }
 
 var score_actual: int = 0
 var ganaste: bool = false
+
+
 
 func menor_puntaje() -> int:
 	var menor_score: int = game_data["score_1"]

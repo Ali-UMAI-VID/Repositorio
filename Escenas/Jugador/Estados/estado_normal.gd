@@ -5,7 +5,7 @@ class_name EstadoNormal
 
 func entrada():
 	print("Velo normalllllllll")
-	Globales.velocidad = 400
+	Globales.velocidad = 1000
 	print(Globales.velocidad)
 
 	maquina.player.actualizar_colision()

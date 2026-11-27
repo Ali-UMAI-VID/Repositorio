@@ -13,8 +13,9 @@ extends Control
 @export var BotonTienda : AnimatedSprite2D
 @export var BotonOpciones : AnimatedSprite2D
 @export var BotonSalir : AnimatedSprite2D
+@onready var ventana_opciones = $Opciones
+@onready var sonido_tienda = $SonidoTienda
 
-@onready var ventana_opciones = $VentanaOpciones
 
 func _process(delta):
 	if PosJugador.position.y == 526:
@@ -25,20 +26,21 @@ func _process(delta):
 		if 	Input.is_action_just_pressed("Espacio"):
 			sonido_boton.play()
 			get_tree().change_scene_to_file(escena_consejos_path)
+	
 	if PosJugador.position.y == 664.5:
 		BotonJugar.frame = 0
 		BotonTienda.frame = 1
 		BotonOpciones.frame = 0
 		BotonSalir.frame = 0
-		if 	Input.is_action_pressed("Espacio"):
-			sonido_boton.play()
+		if 	Input.is_action_just_pressed("Espacio"):
+			sonido_tienda.play()
 			await get_tree().change_scene_to_file(escena_skins_path)
 	if PosJugador.position.y == 803:
 		BotonJugar.frame = 0
 		BotonTienda.frame = 0
 		BotonOpciones.frame = 1
 		BotonSalir.frame = 0
-		if 	Input.is_action_pressed("Espacio"):
+		if 	Input.is_action_just_pressed("Espacio"):
 			sonido_boton.play()
 			ventana_opciones.visible = true
 	if PosJugador.position.y == 941.5:
@@ -46,7 +48,7 @@ func _process(delta):
 		BotonTienda.frame = 0
 		BotonOpciones.frame = 0
 		BotonSalir.frame = 1
-		if 	Input.is_action_pressed("Espacio"):
+		if 	Input.is_action_just_pressed("Espacio"):
 			sonido_boton.play()
 			get_tree().quit()
 
