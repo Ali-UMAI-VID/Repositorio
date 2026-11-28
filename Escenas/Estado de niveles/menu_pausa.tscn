@@ -1,0 +1,354 @@
+[gd_scene format=3 uid="uid://ce5qpag5eor7i"]
+
+[ext_resource type="Script" uid="uid://d0koc5mxnlqw7" path="res://Escenas/Estado de niveles/menu_pausa.gd" id="1_rntq8"]
+[ext_resource type="Texture2D" uid="uid://dr3328ejjlshq" path="res://Assets/Interfaz/Posicion del usuario.png" id="2_1vc7w"]
+[ext_resource type="Texture2D" uid="uid://c5udcfm4dc38x" path="res://Assets/Interfaz/Fondo/Estado de partida/Victoria_derrota/marcoPuntajes.png" id="3_8u07n"]
+[ext_resource type="Texture2D" uid="uid://bl0smvnocrnyd" path="res://Assets/Interfaz/Fondo/Estado de partida/Menu/Ventana opciones.png" id="4_40ogs"]
+[ext_resource type="FontFile" uid="uid://l3vsgpyihkfb" path="res://Assets/Interfaz/Tipografía/Jersey_20/Jersey20-Regular.ttf" id="5_5ncyc"]
+[ext_resource type="Texture2D" uid="uid://d1h6bbir48wgf" path="res://Assets/Interfaz/botones/RENAUDAR NO.png" id="6_18mun"]
+[ext_resource type="Texture2D" uid="uid://cuypqgwkthe3j" path="res://Assets/Interfaz/botones/RENAUDAR SI.png" id="7_2nu7a"]
+[ext_resource type="Texture2D" uid="uid://d0qbqki6l2pv0" path="res://Assets/Interfaz/botones/OPCIONES no.png" id="8_fa4l6"]
+[ext_resource type="Texture2D" uid="uid://cav7vl56fcvlu" path="res://Assets/Interfaz/botones/OPCIONES si.png" id="9_qy1mi"]
+[ext_resource type="Texture2D" uid="uid://blxqejujrhl21" path="res://Assets/Interfaz/botones/salir no.png" id="10_dnb5c"]
+[ext_resource type="Texture2D" uid="uid://112pquhkp1o3" path="res://Assets/Interfaz/botones/salir si.png" id="11_byxna"]
+[ext_resource type="Texture2D" uid="uid://dpurng31e8abd" path="res://Assets/Interfaz/botones/BOTON TIENDA 2.png" id="12_y4tdq"]
+[ext_resource type="Texture2D" uid="uid://c7y1jk455o7o2" path="res://Assets/Interfaz/botones/BOTON TIENDA.png" id="13_owtml"]
+[ext_resource type="Texture2D" uid="uid://derkfdmqpomaj" path="res://Assets/Interfaz/botones/BOTON JUGAR no.png" id="14_iwkjv"]
+[ext_resource type="Texture2D" uid="uid://duc3wcu1bo6qg" path="res://Assets/Interfaz/botones/BOTON JUGAR.png" id="15_tijre"]
+[ext_resource type="Texture2D" uid="uid://dk2hq5crcprly" path="res://Assets/Interfaz/botones/VOLVER NO.png" id="16_c8252"]
+[ext_resource type="Texture2D" uid="uid://dimruaby31jv" path="res://Assets/Interfaz/botones/VOLVER SI.png" id="17_6s7ph"]
+[ext_resource type="AudioStream" uid="uid://c120k7oxkysx6" path="res://Sonidos/Musica/Jumpin (Nivel 2) .mp3" id="18_d7e03"]
+[ext_resource type="AudioStream" uid="uid://bwpcdr1foh71x" path="res://Sonidos/Musica/Paint it black (Nivel 1).mp3" id="19_v54a1"]
+[ext_resource type="AudioStream" uid="uid://bldlio3gub6yg" path="res://Sonidos/Musica/Gimme Shelter (Nivel 3 Final) .mp3" id="20_85law"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6yf8n"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_8u07n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_40ogs")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="Gradient" id="Gradient_xkpgu"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_kg5ow"]
+gradient = SubResource("Gradient_xkpgu")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lxp7m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_18mun")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_2nu7a")
+}],
+"loop": 1,
+"name": &"Jugar",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_fa4l6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qy1mi")
+}],
+"loop": 1,
+"name": &"Opciones",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_dnb5c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_byxna")
+}],
+"loop": 1,
+"name": &"Salir",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_y4tdq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_owtml")
+}],
+"loop": 1,
+"name": &"Tienda",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ggd1l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_iwkjv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_tijre")
+}],
+"loop": 1,
+"name": &"Jugar",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_fa4l6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qy1mi")
+}],
+"loop": 1,
+"name": &"Opciones",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_c8252")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_6s7ph")
+}],
+"loop": 1,
+"name": &"Salir",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_y4tdq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_owtml")
+}],
+"loop": 1,
+"name": &"Tienda",
+"speed": 5.0
+}]
+
+[node name="MenuPausa" type="Control" unique_id=1616514042]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rntq8")
+escena_menu_path = "res://Escenas/Estado de niveles/menu.tscn"
+
+[node name="Panel" type="Panel" parent="." unique_id=310047610]
+visible = false
+self_modulate = Color(6.3557987, 1.637231, 8.891243, 0.20784314)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PosicionJugador" type="TextureRect" parent="." unique_id=500010222]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 646.0
+offset_top = 490.5
+offset_right = 747.0
+offset_bottom = 590.5
+scale = Vector2(0.24, 0.24)
+pivot_offset = Vector2(50, 50.5)
+texture = ExtResource("2_1vc7w")
+
+[node name="Textura_pausa" type="AnimatedSprite2D" parent="." unique_id=1598324377]
+position = Vector2(961, 542)
+sprite_frames = SubResource("SpriteFrames_6yf8n")
+
+[node name="JugadorPosicion" type="ColorRect" parent="Textura_pausa" unique_id=2059063954]
+modulate = Color(1, 1, 1, 0)
+offset_left = -310.0
+offset_top = -14.0
+offset_right = -236.57
+offset_bottom = 11.0
+pivot_offset = Vector2(37, 13)
+
+[node name="VBoxContainerPausa" type="VBoxContainer" parent="." unique_id=882950276]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -329.0
+offset_top = -230.5
+offset_right = 329.0
+offset_bottom = 134.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainerPausa" unique_id=471641749]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_vertical = 6
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainerPausa/HBoxContainer" unique_id=663860279]
+modulate = Color(0.8980392, 0.5764706, 0.019607844, 1)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_5ncyc")
+theme_override_font_sizes/font_size = 64
+text = "                   
+                    Pausa                    "
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainerPausa" unique_id=827419616]
+layout_mode = 2
+size_flags_vertical = 10
+
+[node name="TabContainerPausa" type="TabContainer" parent="VBoxContainerPausa" unique_id=873008759]
+modulate = Color(1, 1, 1, 0)
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+current_tab = 0
+
+[node name="SonidoPausa" type="VBoxContainer" parent="VBoxContainerPausa/TabContainerPausa" unique_id=1111603118]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="LabelMasterVol" type="Label" parent="VBoxContainerPausa/TabContainerPausa/SonidoPausa" unique_id=1631642540]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_5ncyc")
+text = "Volumen general"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SliderMasterVol" type="HSlider" parent="VBoxContainerPausa/TabContainerPausa/SonidoPausa" unique_id=1608314586]
+layout_mode = 2
+min_value = -50.0
+max_value = 0.0
+step = 10.0
+value = -10.0
+
+[node name="LabelMusicVol" type="Label" parent="VBoxContainerPausa/TabContainerPausa/SonidoPausa" unique_id=1720560719]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_5ncyc")
+text = "Música"
+horizontal_alignment = 1
+
+[node name="SliderMusicVol" type="HSlider" parent="VBoxContainerPausa/TabContainerPausa/SonidoPausa" unique_id=594155528]
+layout_mode = 2
+min_value = -50.0
+max_value = 0.0
+step = 10.0
+value = -10.0
+
+[node name="LabelEfectosVol" type="Label" parent="VBoxContainerPausa/TabContainerPausa/SonidoPausa" unique_id=1085765479]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_5ncyc")
+text = "Efectos de sonido"
+horizontal_alignment = 1
+
+[node name="SliderEfectosVol" type="HSlider" parent="VBoxContainerPausa/TabContainerPausa/SonidoPausa" unique_id=888544033]
+layout_mode = 2
+min_value = -50.0
+max_value = 0.0
+step = 10.0
+value = -10.0
+
+[node name="SalirPausa" type="VBoxContainer" parent="VBoxContainerPausa/TabContainerPausa" unique_id=981111664]
+visible = false
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="LabelMasterVol" type="Label" parent="VBoxContainerPausa/TabContainerPausa/SalirPausa" unique_id=2142750456]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_5ncyc")
+
+[node name="SliderMasterVol" type="HSlider" parent="VBoxContainerPausa/TabContainerPausa/SalirPausa" unique_id=1032816202]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+min_value = -50.0
+max_value = 0.0
+step = 10.0
+
+[node name="LabelMusicVol" type="Label" parent="VBoxContainerPausa/TabContainerPausa/SalirPausa" unique_id=832909113]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_5ncyc")
+
+[node name="SliderMusicVol" type="HSlider" parent="VBoxContainerPausa/TabContainerPausa/SalirPausa" unique_id=1067520496]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+min_value = -50.0
+max_value = 0.0
+value = -10.0
+
+[node name="LabelEfectosVol" type="Label" parent="VBoxContainerPausa/TabContainerPausa/SalirPausa" unique_id=1378492160]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_5ncyc")
+
+[node name="SliderEfectosVol" type="HSlider" parent="VBoxContainerPausa/TabContainerPausa/SalirPausa" unique_id=1453836660]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+min_value = -50.0
+max_value = 0.0
+value = -10.0
+
+[node name="PosicionPausa" type="Sprite2D" parent="." unique_id=805809551]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(960, 504)
+texture = SubResource("GradientTexture2D_kg5ow")
+offset = Vector2(-0.50000095, -0.5076923)
+
+[node name="JugarSprites" type="AnimatedSprite2D" parent="." unique_id=819209756]
+position = Vector2(961, 503.5)
+scale = Vector2(0.34, 0.34)
+sprite_frames = SubResource("SpriteFrames_lxp7m")
+animation = &"Jugar"
+
+[node name="OpcionesSprites" type="AnimatedSprite2D" parent="." unique_id=1952268774]
+position = Vector2(961, 601.5)
+scale = Vector2(0.34, 0.34)
+sprite_frames = SubResource("SpriteFrames_ggd1l")
+animation = &"Opciones"
+
+[node name="SalirSprites" type="AnimatedSprite2D" parent="." unique_id=845874215]
+position = Vector2(961, 699.5)
+scale = Vector2(0.34, 0.34)
+sprite_frames = SubResource("SpriteFrames_ggd1l")
+animation = &"Salir"
+
+[node name="SpawnEne" type="Timer" parent="." unique_id=429395358]
+wait_time = 0.5
+autostart = true
+
+[node name="AudioNivel3" type="AudioStreamPlayer" parent="." unique_id=1365269669]
+stream = ExtResource("18_d7e03")
+volume_db = -20.0
+pitch_scale = 1.1
+bus = &"Musica"
+parameters/looping = false
+
+[node name="AudioNivel2" type="AudioStreamPlayer" parent="." unique_id=45702909]
+stream = ExtResource("19_v54a1")
+volume_db = -20.0
+bus = &"Musica"
+parameters/looping = false
+
+[node name="AudioNivel1" type="AudioStreamPlayer" parent="." unique_id=139224932]
+stream = ExtResource("20_85law")
+volume_db = -20.0
+bus = &"Musica"
+parameters/looping = false
+
+[connection signal="value_changed" from="VBoxContainerPausa/TabContainerPausa/SonidoPausa/SliderMasterVol" to="." method="_on_slider_master_vol_value_changed"]
+[connection signal="value_changed" from="VBoxContainerPausa/TabContainerPausa/SonidoPausa/SliderMusicVol" to="." method="_on_slider_music_vol_value_changed"]
+[connection signal="value_changed" from="VBoxContainerPausa/TabContainerPausa/SonidoPausa/SliderEfectosVol" to="." method="_on_slider_efectos_vol_value_changed"]

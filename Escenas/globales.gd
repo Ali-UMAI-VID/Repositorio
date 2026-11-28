@@ -9,6 +9,8 @@ var timer : float = 60
 var vidas : int = 3
 var pucho : bool = false
 var nivel : int = 0
+var mostrando_pausa : bool = false
+var pausa_menu: bool = false
 
 var nivel_escena : Node2D
 

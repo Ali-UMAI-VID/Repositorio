@@ -82,7 +82,7 @@ func _physics_process(delta):
 		skin_3.frame = 3
 	
 	###  skin 4  #######
-	print(PosJugador.position.y)
+	#print(PosJugador.position.y)
 	if Globales.game_data["skin_4"] == false:
 		if PosJugador.position.x == skin_4.position.x and PosJugador.position.y == skin_4.position.y:
 			skin_4.frame = 1

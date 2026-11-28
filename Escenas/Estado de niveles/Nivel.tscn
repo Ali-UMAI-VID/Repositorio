@@ -33,6 +33,7 @@
 [ext_resource type="PackedScene" uid="uid://cd2l5b6s68q7u" path="res://Escenas/Objetos/Negativos/porra.tscn" id="29_56211"]
 [ext_resource type="AudioStream" uid="uid://c120k7oxkysx6" path="res://Sonidos/Musica/Jumpin (Nivel 2) .mp3" id="31_n15ev"]
 [ext_resource type="AudioStream" uid="uid://bwpcdr1foh71x" path="res://Sonidos/Musica/Paint it black (Nivel 1).mp3" id="32_otbvg"]
+[ext_resource type="PackedScene" uid="uid://ce5qpag5eor7i" path="res://Escenas/Estado de niveles/menu_pausa.tscn" id="34_otbvg"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vq16u"]
 animations = [{
@@ -220,6 +221,7 @@ animations = [{
 
 [node name="Nivel" type="Node2D" unique_id=582695337]
 script = ExtResource("1_of526")
+escena_menu_path = "res://Escenas/Estado de niveles/menu.tscn"
 escena_perdiste_path = "res://Escenas/Estado de niveles/perdiste.tscn"
 escena_ganaste_path = "res://Escenas/Estado de niveles/ganaste.tscn"
 
@@ -338,7 +340,10 @@ text = "60"
 horizontal_alignment = 1
 script = ExtResource("4_s50yn")
 
-[node name="PantallaMuerte" type="CanvasLayer" parent="." unique_id=2093990462]
+[node name="CanvasLayerPausa" type="CanvasLayer" parent="." unique_id=1127377653]
+
+[node name="MenuPausa" parent="CanvasLayerPausa" unique_id=1616514042 instance=ExtResource("34_otbvg")]
+visible = false
 
 [node name="SpawnEne" type="Timer" parent="." unique_id=278772603]
 wait_time = 0.5
@@ -364,5 +369,4 @@ bus = &"Musica"
 parameters/looping = false
 
 [connection signal="body_entered" from="Juego/AreaMuerte" to="." method="_on_area_muerte_body_entered"]
-[connection signal="body_shape_entered" from="Juego/AreaMuerte" to="." method="_on_area_muerte_body_shape_entered"]
 [connection signal="timeout" from="SpawnEne" to="Juego/SpawnEnemigo" method="spawn_enemigos"]

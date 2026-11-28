@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://c83qedt3ffld5"]
 
 [ext_resource type="Script" uid="uid://chy2krhifb54k" path="res://Escenas/Estado de niveles/menu.gd" id="1_2fnph"]
-[ext_resource type="PackedScene" uid="uid://boxfsy4mht7el" path="res://Escenas/Interfaz/opciones.tscn" id="2_imrmf"]
 [ext_resource type="Texture2D" uid="uid://ddv0jghhawdc8" path="res://Assets/Interfaz/Fondo/fondo menu.png" id="3_dn2hn"]
 [ext_resource type="Texture2D" uid="uid://dr3328ejjlshq" path="res://Assets/Interfaz/Posicion del usuario.png" id="4_jq00g"]
 [ext_resource type="AudioStream" uid="uid://dlnj76kn4q24m" path="res://Sonidos/Musica/Start me up (PantallaTitulo) .mp3" id="4_o6iyx"]
@@ -14,6 +13,8 @@
 [ext_resource type="Texture2D" uid="uid://112pquhkp1o3" path="res://Assets/Interfaz/botones/salir si.png" id="12_thyyr"]
 [ext_resource type="Texture2D" uid="uid://dpurng31e8abd" path="res://Assets/Interfaz/botones/BOTON TIENDA 2.png" id="13_u4hrg"]
 [ext_resource type="Texture2D" uid="uid://c7y1jk455o7o2" path="res://Assets/Interfaz/botones/BOTON TIENDA.png" id="14_ghd6a"]
+[ext_resource type="Texture2D" uid="uid://bl0smvnocrnyd" path="res://Assets/Interfaz/Fondo/Estado de partida/Menu/Ventana opciones.png" id="14_l30rk"]
+[ext_resource type="FontFile" uid="uid://l3vsgpyihkfb" path="res://Assets/Interfaz/Tipografía/Jersey_20/Jersey20-Regular.ttf" id="15_fxen5"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vq16u"]
 animations = [{
@@ -124,6 +125,8 @@ scale = Vector2(0.8, 0.8)
 sprite_frames = SubResource("SpriteFrames_vq16u")
 animation = &"Salir"
 
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=268364350]
+
 [node name="PosicionJugador" type="TextureRect" parent="." unique_id=466335042]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 0
@@ -133,10 +136,9 @@ offset_right = 1178.0
 offset_bottom = 626.0
 texture = ExtResource("4_jq00g")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=268364350]
-
-[node name="Opciones" parent="." unique_id=1717853450 instance=ExtResource("2_imrmf")]
+[node name="PanelContainerOpciones" type="PanelContainer" parent="." unique_id=459518947]
 visible = false
+self_modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -147,3 +149,137 @@ offset_left = -644.0
 offset_top = -271.0
 offset_right = 644.0
 offset_bottom = 271.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(644, 284)
+
+[node name="Textura_opciones" type="TextureRect" parent="PanelContainerOpciones" unique_id=1197925983]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("14_l30rk")
+
+[node name="JugadorPosicion" type="ColorRect" parent="PanelContainerOpciones/Textura_opciones" unique_id=241733499]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 321.0
+offset_top = 253.0
+offset_right = 394.43
+offset_bottom = 284.19
+
+[node name="VBoxContainerOpciones" type="VBoxContainer" parent="PanelContainerOpciones" unique_id=2118243600]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainerOpciones/VBoxContainerOpciones" unique_id=1266232674]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_vertical = 6
+alignment = 1
+
+[node name="Label" type="Label" parent="PanelContainerOpciones/VBoxContainerOpciones/HBoxContainer" unique_id=1352122881]
+modulate = Color(0.8980392, 0.5764706, 0.019607844, 1)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("15_fxen5")
+theme_override_font_sizes/font_size = 64
+text = "                 Opciones                 "
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainerOpciones/VBoxContainerOpciones" unique_id=1538273786]
+layout_mode = 2
+size_flags_vertical = 10
+theme_override_constants/margin_top = 50
+
+[node name="TabContainer" type="TabContainer" parent="PanelContainerOpciones/VBoxContainerOpciones" unique_id=260885975]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+current_tab = 0
+
+[node name="Sonido" type="VBoxContainer" parent="PanelContainerOpciones/VBoxContainerOpciones/TabContainer" unique_id=1806785015]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="LabelMasterVol" type="Label" parent="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Sonido" unique_id=789874737]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("15_fxen5")
+text = "Volumen general"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SliderMasterVol" type="HSlider" parent="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Sonido" unique_id=862106929]
+layout_mode = 2
+min_value = -50.0
+max_value = 0.0
+step = 10.0
+value = -10.0
+
+[node name="LabelMusicVol" type="Label" parent="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Sonido" unique_id=926259486]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("15_fxen5")
+text = "Música"
+horizontal_alignment = 1
+
+[node name="SliderMusicVol" type="HSlider" parent="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Sonido" unique_id=820187400]
+layout_mode = 2
+min_value = -50.0
+max_value = 0.0
+step = 10.0
+value = -10.0
+
+[node name="LabelEfectosVol" type="Label" parent="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Sonido" unique_id=1783938448]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("15_fxen5")
+text = "Efectos de sonido"
+horizontal_alignment = 1
+
+[node name="SliderEfectosVol" type="HSlider" parent="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Sonido" unique_id=1856170491]
+layout_mode = 2
+min_value = -50.0
+max_value = 0.0
+step = 10.0
+value = -10.0
+
+[node name="Salir" type="VBoxContainer" parent="PanelContainerOpciones/VBoxContainerOpciones/TabContainer" unique_id=779968515]
+visible = false
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="LabelMasterVol" type="Label" parent="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Salir" unique_id=1705554913]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("15_fxen5")
+
+[node name="SliderMasterVol" type="HSlider" parent="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Salir" unique_id=1560921530]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+min_value = -50.0
+max_value = 0.0
+step = 10.0
+
+[node name="LabelMusicVol" type="Label" parent="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Salir" unique_id=1702074448]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("15_fxen5")
+
+[node name="SliderMusicVol" type="HSlider" parent="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Salir" unique_id=1365630481]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+min_value = -50.0
+max_value = 0.0
+value = -10.0
+
+[node name="LabelEfectosVol" type="Label" parent="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Salir" unique_id=1356320277]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("15_fxen5")
+
+[node name="SliderEfectosVol" type="HSlider" parent="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Salir" unique_id=1140283695]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+min_value = -50.0
+max_value = 0.0
+value = -10.0
+
+[connection signal="value_changed" from="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Sonido/SliderMasterVol" to="." method="_on_slider_master_vol_value_changed"]
+[connection signal="value_changed" from="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Sonido/SliderMusicVol" to="." method="_on_slider_music_vol_value_changed"]
+[connection signal="value_changed" from="PanelContainerOpciones/VBoxContainerOpciones/TabContainer/Sonido/SliderEfectosVol" to="." method="_on_slider_efectos_vol_value_changed"]

@@ -10,7 +10,7 @@ func iniciar_timer(tiempo: float):
 	timer_efectos.stop()
 	timer_efectos.wait_time = tiempo
 	timer_efectos.start()
-	print("inicia_timer")
+	#print("inicia_timer")
 func transcicionar(nombre_estado: String):
 	var nuevo_estado = get_node(nombre_estado)
 

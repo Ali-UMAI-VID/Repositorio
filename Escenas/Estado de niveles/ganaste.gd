@@ -19,8 +19,8 @@ var posiciones_y = [496 , 548, 600, 652, 704]
 func _ready():
 	if Globales.nivel == 3:
 		animation_final_niveles.play("Animacion_niveles_terminados")
-		Globales.game_data["monedas"] += 2000 * Globales.game_data["sesion_juego"]
-		print(Globales.game_data["monedas"])	
+		Globales.game_data["monedas"] += 2000 + (Globales.game_data["sesion_juego"] - 1 ) * 200
+		#print(Globales.game_data["monedas"])	
 	
 	texto_de_felicitaciones.text = "Felicidades, recibiste " + str(Globales.game_data["monedas"]) + " de monedas.
 REVISA LA TIENDA!!!!!!"

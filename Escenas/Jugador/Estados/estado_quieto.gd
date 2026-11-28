@@ -4,7 +4,7 @@ class_name EstadoQuieto
 
 func entrada():
 	timer_efectos.start(3.0)
-	print("quietotootototooooooooooooooooo")	
+	#print("quietotootototooooooooooooooooo")	
 	Globales.velocidad = 0
 
 func salida():

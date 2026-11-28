@@ -4,9 +4,9 @@ class_name EstadoNormal
 @onready var animacion_jugador = $"../../AnimacionJugador"
 
 func entrada():
-	print("Velo normalllllllll")
+	#print("Velo normalllllllll")
 	Globales.velocidad = 1000
-	print(Globales.velocidad)
+	#print(Globales.velocidad)
 
 	maquina.player.actualizar_colision()
 

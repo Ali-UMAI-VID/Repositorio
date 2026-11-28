@@ -20,7 +20,7 @@ var ranking = [1,2,3,4,5]
 var posiciones_y = [496 , 548, 600, 652, 704]
 
 func _ready():
-	print(Globales.score_actual)
+	#print(Globales.score_actual)
 	if Globales.game_data["sesion_juego"] <= 5:
 		var clave = "score_" + str(Globales.game_data["sesion_juego"])
 		Globales.game_data[clave] = Globales.score_actual

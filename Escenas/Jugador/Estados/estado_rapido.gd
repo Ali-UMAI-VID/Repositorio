@@ -5,7 +5,7 @@ class_name EstadoRapido
 
 func entrada():
 	timer_efectos.start(3.0)
-	print("Velo rapidaaaaaaaaa")
+	#print("Velo rapidaaaaaaaaa")
 	Globales.velocidad = 1500
 
 func salida():
