@@ -107,6 +107,7 @@ tracks/1/keys = {
 
 [sub_resource type="Animation" id="Animation_i8txy"]
 resource_name = "flashes_esposa"
+length = 3.0
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -115,10 +116,10 @@ tracks/0/path = NodePath("../Flash:color")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.13333334, 0.20000002, 0.33333334, 0.3352859, 0.40195256, 0.4647141, 0.46666667, 0.5333333, 0.5980475, 0.6, 0.73138076, 0.73333335, 0.79999995, 0.9333333, 1),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.13333334, 0.20000002, 0.33333334, 0.3352859, 0.40195256, 0.4647141, 0.46666667, 0.5333333, 0.5980475, 0.6, 0.73138076, 0.73333335, 0.79999995, 0.9333333, 1, 1.17, 1.3033333, 1.37, 1.5033333, 1.5052859, 1.5719526, 1.6347141, 1.6366667, 1.7033333, 1.7680475, 1.77, 1.9013808, 1.9033333, 1.9699999, 2.1033332, 2.17, 2.34, 2.4733334, 2.54, 2.6733332, 2.6752858, 2.7419524, 2.804714, 2.8066666, 2.8733332, 2.9380474, 2.94),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [Color(0, 0, 1, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0, 0, 1, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1)]
+"values": [Color(0, 0, 1, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0, 0, 1, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1), Color(0, 0, 1, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0, 0, 1, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1), Color(0, 0, 1, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1), Color(0, 0, 1, 1), Color(0.62352943, 0, 0, 1), Color(0.62352943, 0, 0, 1)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -127,10 +128,10 @@ tracks/1/path = NodePath("../Flash:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.13333334, 0.33333334, 0.4, 0.53519815, 0.76666665, 0.93817085, 1),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.13333334, 0.33333334, 0.4, 0.53519815, 0.76666665, 0.93817085, 1, 1.17, 1.3033333, 1.5033333, 1.5699999, 1.705198, 1.9366666, 2.1081707, 2.17, 2.34, 2.4733334, 2.6733332, 2.74, 2.8751981),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.78431374), Color(1, 1, 1, 0.24705882), Color(1, 1, 1, 0.78431374), Color(1, 1, 1, 0.24705882), Color(1, 1, 1, 0.78431374), Color(1, 1, 1, 0.24705882), Color(1, 1, 1, 0)]
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.78431374), Color(1, 1, 1, 0.24705882), Color(1, 1, 1, 0.78431374), Color(1, 1, 1, 0.24705882), Color(1, 1, 1, 0.78431374), Color(1, 1, 1, 0.24705882), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.78431374), Color(1, 1, 1, 0.24705882), Color(1, 1, 1, 0.78431374), Color(1, 1, 1, 0.24705882), Color(1, 1, 1, 0.78431374), Color(1, 1, 1, 0.24705882), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.78431374), Color(1, 1, 1, 0.24705882), Color(1, 1, 1, 0.78431374), Color(1, 1, 1, 0.24705882)]
 }
 
 [sub_resource type="Animation" id="Animation_n15ev"]
@@ -352,21 +353,20 @@ autostart = true
 [node name="AudioNivel3" type="AudioStreamPlayer" parent="." unique_id=770613825]
 stream = ExtResource("31_n15ev")
 volume_db = -20.0
-pitch_scale = 1.1
 bus = &"Musica"
-parameters/looping = false
+parameters/looping = true
 
 [node name="AudioNivel2" type="AudioStreamPlayer" parent="." unique_id=1907844630]
 stream = ExtResource("32_otbvg")
 volume_db = -20.0
 bus = &"Musica"
-parameters/looping = false
+parameters/looping = true
 
 [node name="AudioNivel1" type="AudioStreamPlayer" parent="." unique_id=618983815]
 stream = ExtResource("12_whbte")
 volume_db = -20.0
 bus = &"Musica"
-parameters/looping = false
+parameters/looping = true
 
 [connection signal="body_entered" from="Juego/AreaMuerte" to="." method="_on_area_muerte_body_entered"]
 [connection signal="timeout" from="SpawnEne" to="Juego/SpawnEnemigo" method="spawn_enemigos"]

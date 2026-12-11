@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bm888kssi2mw4" path="res://Escenas/Objetos/Negativos/porra.gd" id="1_saqd8"]
 [ext_resource type="Texture2D" uid="uid://1uif747hh4x4" path="res://Assets/Objetos/Porra.png" id="2_uk001"]
+[ext_resource type="AudioStream" uid="uid://b8b6bm6unlggi" path="res://Sonidos/Efectos/Objetos/Negativos/placa-1.wav" id="3_uk001"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vq16u"]
 size = Vector2(114.5513, 25.455845)
@@ -9,12 +10,18 @@ size = Vector2(114.5513, 25.455845)
 [node name="Porra" type="Area2D" unique_id=318324965]
 script = ExtResource("1_saqd8")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1348352969]
+[node name="SpritePorra" type="Sprite2D" parent="." unique_id=1348352969]
 position = Vector2(0, -32)
 texture = ExtResource("2_uk001")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1553999859]
+[node name="CollisionPorra" type="CollisionShape2D" parent="." unique_id=1553999859]
 position = Vector2(12.000002, -43.999996)
 rotation = -0.7853982
 scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("RectangleShape2D_vq16u")
+
+[node name="SonidoPorra" type="AudioStreamPlayer2D" parent="." unique_id=1175939514]
+stream = ExtResource("3_uk001")
+volume_db = -10.0
+pitch_scale = 0.35
+bus = &"Efectos"

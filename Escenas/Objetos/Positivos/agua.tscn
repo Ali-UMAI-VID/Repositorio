@@ -10,15 +10,16 @@ size = Vector2(37, 54)
 [node name="Agua" type="Area2D" unique_id=1418312346]
 script = ExtResource("1_eugl0")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1780720056]
+[node name="SpriteAgua" type="Sprite2D" parent="." unique_id=1780720056]
 position = Vector2(0, -51)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_dqyyp")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=567106293]
+[node name="CollisionAgua" type="CollisionShape2D" parent="." unique_id=567106293]
 position = Vector2(0, -73)
 shape = SubResource("RectangleShape2D_eugl0")
 
 [node name="SonidoAgua" type="AudioStreamPlayer2D" parent="." unique_id=1152934815]
 stream = ExtResource("3_tppj6")
+volume_db = -10.0
 bus = &"Efectos"

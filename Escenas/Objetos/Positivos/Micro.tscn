@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://d2666k7ohdi22" path="res://Escenas/Objetos/Positivos/micro.tscn.gd" id="1_8tdjd"]
 [ext_resource type="Texture2D" uid="uid://chihcwditm8e2" path="res://Assets/Objetos/microfono pixel art 1.png" id="2_8tdjd"]
+[ext_resource type="AudioStream" uid="uid://mgx718qerk4j" path="res://Sonidos/Efectos/Objetos/Positivos/CD(+1vida).wav" id="3_dfhht"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8tdjd"]
 radius = 11.428571
@@ -10,11 +11,17 @@ height = 74.285706
 [node name="MicroEscena" type="Area2D" unique_id=577919707]
 script = ExtResource("1_8tdjd")
 
-[node name="Microfono" type="Sprite2D" parent="." unique_id=173206326]
+[node name="SpriteMicrofono" type="Sprite2D" parent="." unique_id=173206326]
 scale = Vector2(0.37160492, 0.37160492)
 texture = ExtResource("2_8tdjd")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=331977170]
+[node name="CollisionMicrofono" type="CollisionShape2D" parent="." unique_id=331977170]
 position = Vector2(0, -23)
 scale = Vector2(0.7, 0.7)
 shape = SubResource("CapsuleShape2D_8tdjd")
+
+[node name="SonidoMicrofono" type="AudioStreamPlayer2D" parent="." unique_id=481082707]
+stream = ExtResource("3_dfhht")
+volume_db = -17.0
+pitch_scale = 2.0
+bus = &"Efectos"

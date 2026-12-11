@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c57joxyhrbvac" path="res://Escenas/Objetos/Positivos/puchos.gd" id="1_bwt8d"]
 [ext_resource type="Texture2D" uid="uid://cq2nf4f5jnady" path="res://Assets/Objetos/puchito.png" id="1_copdy"]
+[ext_resource type="AudioStream" uid="uid://bicmyc1qct5lt" path="res://Sonidos/Efectos/Objetos/Positivos/VINILO(+2vida).wav" id="3_e1xfl"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vpy8e"]
 size = Vector2(775, 911.1112)
@@ -10,12 +11,17 @@ size = Vector2(775, 911.1112)
 scale = Vector2(0.3, 0.3)
 script = ExtResource("1_bwt8d")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=904682242]
+[node name="SpritePuchos" type="Sprite2D" parent="." unique_id=904682242]
 position = Vector2(5.684342e-14, -1.1368684e-13)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("1_copdy")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=719427576]
+[node name="CollisionPuchos" type="CollisionShape2D" parent="." unique_id=719427576]
 position = Vector2(-39.999996, 19.999985)
 scale = Vector2(0.3, 0.3)
 shape = SubResource("RectangleShape2D_vpy8e")
+
+[node name="SonidoPuchos" type="AudioStreamPlayer2D" parent="." unique_id=55013227]
+stream = ExtResource("3_e1xfl")
+volume_db = -17.0
+bus = &"Efectos"

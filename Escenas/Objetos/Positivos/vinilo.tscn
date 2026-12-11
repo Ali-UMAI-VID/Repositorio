@@ -10,7 +10,7 @@ radius = 33.06055
 [node name="Vinilo" type="Area2D" unique_id=590292926]
 script = ExtResource("1_qs8ef")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=633515165]
+[node name="SpriteVinilo" type="Sprite2D" parent="." unique_id=633515165]
 position = Vector2(0, -56)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_cac4e")
@@ -21,4 +21,6 @@ shape = SubResource("CircleShape2D_qs8ef")
 
 [node name="SonidoVinilo" type="AudioStreamPlayer2D" parent="." unique_id=74974244]
 stream = ExtResource("3_s2ylp")
+volume_db = -17.876
+pitch_scale = 2.5
 bus = &"Efectos"

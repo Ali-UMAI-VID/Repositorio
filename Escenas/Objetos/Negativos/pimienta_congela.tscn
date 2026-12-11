@@ -10,12 +10,12 @@ size = Vector2(56, 113.5)
 script = ExtResource("1_7v437")
 Timeresposas = NodePath("CongeladoTimer")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=128393919]
+[node name="SpritePimienta" type="Sprite2D" parent="." unique_id=128393919]
 position = Vector2(0, -59)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("2_ke77n")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=141309711]
+[node name="CollisionPimienta" type="CollisionShape2D" parent="." unique_id=141309711]
 position = Vector2(0, -58.25)
 shape = SubResource("RectangleShape2D_jyg4c")
 

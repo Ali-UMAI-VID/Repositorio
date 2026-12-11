@@ -20,6 +20,7 @@ var tiempo_flash = 2
 
 var animacion_en_curso = false
 var escena_cambiando = false
+var pitch = 1.0
 
 func _ready():
 
@@ -40,6 +41,11 @@ func _ready():
 
 
 func _process(delta):
+	_actualizar_pitch()
+
+	audio_nivel_1.pitch_scale = pitch
+	audio_nivel_2.pitch_scale = pitch
+	audio_nivel_3.pitch_scale = pitch
 
 	# Control de pausa
 	get_tree().paused = Globales.mostrando_pausa
@@ -101,7 +107,6 @@ func _controlar_animaciones():
 
 	elif Globales.marihuana_fondo:
 		_reproducir_animacion("marihuana")
-		Globales.marihuana_fondo = false
 
 
 func _reproducir_animacion(nombre : String):
@@ -148,3 +153,14 @@ func flash_yuta():
 	await get_tree().create_timer(tiempo_flash).timeout
 
 	flash_animation.stop()
+
+
+func _actualizar_pitch():
+	if Globales.marihuana_fondo:
+		pitch = 2.0
+
+	elif Globales.flashes_esposas:
+		pitch = 0.67
+
+	else:
+		pitch = 1.0

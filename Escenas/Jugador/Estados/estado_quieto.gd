@@ -1,8 +1,10 @@
 extends Estado
 class_name EstadoQuieto
 @onready var timer_efectos = $"../TimerEfectos"
+@onready var sonido_pimienta = $"../../Sonidos/SonidoPimienta"
 
 func entrada():
+	sonido_pimienta.play()
 	timer_efectos.start(3.0)
 	#print("quietotootototooooooooooooooooo")	
 	Globales.velocidad = 0
@@ -27,6 +29,6 @@ func _on_area_boca_area_entered(area):
 
 	if area is Item:
 		area._on_boca_tocada()
-
-		if not area.enemigo:
-			area.queue_free()
+#
+		#if not area.enemigo:
+			#area.queue_free()

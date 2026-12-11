@@ -35,6 +35,6 @@ func _on_area_boca_area_entered(area):
 
 	if area is Item:
 		area._on_boca_tocada()
-
-		if not area.enemigo:
-			area.queue_free()
+#
+		#if not area.enemigo:
+			#area.queue_free()

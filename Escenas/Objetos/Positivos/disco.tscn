@@ -22,4 +22,5 @@ shape = SubResource("CircleShape2D_76wg1")
 [node name="SonidoDisco" type="AudioStreamPlayer2D" parent="." unique_id=728334498]
 stream = ExtResource("3_chc1m")
 volume_db = -10.069
+pitch_scale = 3.0
 bus = &"Efectos"

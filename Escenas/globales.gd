@@ -16,6 +16,7 @@ var nivel_escena : Node2D
 
 var colision_jug: bool = false
 var flashbang: bool = false
+var flashes_esposas = false
 var marihuana_fondo: bool = false
 var velocidad: int = 1000
 

@@ -18,6 +18,8 @@
 [ext_resource type="Texture2D" uid="uid://bfo30s6ep1nu2" path="res://Assets/Boca/Boca_pt_arriba_5.png" id="11_h2lrk"]
 [ext_resource type="Texture2D" uid="uid://bwnm57hqbjsk1" path="res://Assets/Boca/Boca_pt_arriba_4.png" id="12_5sbph"]
 [ext_resource type="Texture2D" uid="uid://biturq3xevd1j" path="res://Assets/Boca/Boca_pt_arriba_6.png" id="13_kxiwg"]
+[ext_resource type="AudioStream" uid="uid://pxd7k54fh61q" path="res://Sonidos/Efectos/Objetos/Negativos/ESPOSA(5Espera)-2.wav" id="19_ovsq0"]
+[ext_resource type="AudioStream" uid="uid://df1iru2mbv5ww" path="res://Sonidos/Efectos/Objetos/Negativos/ESPOSAS(MusicaEspera).wav" id="20_u04cl"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_lmxlj"]
 animations = [{
@@ -79,7 +81,7 @@ script = ExtResource("1_pd7u1")
 area_boca = NodePath("AreaBoca")
 timer_inv = NodePath("TimerInvencible")
 
-[node name="xdd" type="AnimatedSprite2D" parent="." unique_id=311283863]
+[node name="SkinBocaPtArriba" type="AnimatedSprite2D" parent="." unique_id=311283863]
 visible = false
 position = Vector2(0, 1.9073486e-06)
 scale = Vector2(0.523, 0.523)
@@ -121,6 +123,21 @@ script = ExtResource("9_3doo3")
 [node name="TimerEfectos" type="Timer" parent="MaquinaEstado" unique_id=1810942773]
 wait_time = 3.0
 one_shot = true
+
+[node name="Sonidos" type="Node" parent="." unique_id=1154669494]
+
+[node name="SonidoPimienta" type="AudioStreamPlayer2D" parent="Sonidos" unique_id=1905693702]
+stream = ExtResource("19_ovsq0")
+pitch_scale = 0.67
+
+[node name="SonidoEsposas" type="AudioStreamPlayer2D" parent="Sonidos" unique_id=2078299776]
+stream = ExtResource("20_u04cl")
+pitch_scale = 0.6
+bus = &"Efectos"
+
+[node name="SonidoMarihuana" type="AudioStreamPlayer2D" parent="Sonidos" unique_id=1476595417]
+stream = ExtResource("19_ovsq0")
+pitch_scale = 1.95
 
 [connection signal="area_entered" from="AreaBoca" to="." method="_on_area_boca_area_entered"]
 [connection signal="area_entered" from="AreaBoca" to="MaquinaEstado/EstadoNormal" method="_on_area_boca_area_entered"]

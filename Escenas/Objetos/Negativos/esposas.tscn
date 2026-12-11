@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://bh0ae2xgy8i1m" path="res://Escenas/Objetos/Negativos/-velo.gd" id="1_jyg4c"]
 [ext_resource type="Texture2D" uid="uid://fq2t4iwjbh6x" path="res://Assets/Objetos/esposas pixel art.png" id="1_usse3"]
-[ext_resource type="AudioStream" uid="uid://c1e7r3sours6j" path="res://Sonidos/Efectos/Objetos/Negativos/ESPOSA(5Espera).wav" id="3_ecxqe"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_uw7u7"]
 size = Vector2(94, 43)
@@ -18,7 +17,3 @@ texture = ExtResource("1_usse3")
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=301287424]
 position = Vector2(-3, -22.25)
 shape = SubResource("RectangleShape2D_uw7u7")
-
-[node name="SonidoEsposas" type="AudioStreamPlayer2D" parent="." unique_id=1101942709]
-stream = ExtResource("3_ecxqe")
-bus = &"Efectos"
