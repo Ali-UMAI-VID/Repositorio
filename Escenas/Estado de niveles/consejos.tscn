@@ -121,6 +121,5 @@ offset_bottom = 510.0
 texture = ExtResource("5_xlxj7")
 
 [node name="MarcoConsejos" type="AnimatedSprite2D" parent="." unique_id=976896171]
-position = Vector2(1354, 510.00006)
-scale = Vector2(0.495, 0.495)
+position = Vector2(959, 538)
 sprite_frames = SubResource("SpriteFrames_vpy8e")
